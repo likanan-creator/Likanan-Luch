@@ -1,0 +1,13 @@
+indicator,country,2021,2022,2023,2024,2025,2026,2027,source
+real_gdp_growth_pct,KHM,3.1,5.1,5.0,6.0,5.3,,,World Bank WDI NY.GDP.MKTP.KD.ZG via EconDash
+real_gdp_growth_pct,IDN,3.7,5.3,5.0,5.0,5.1,5.1,5.1,IMF WEO Oct 2026 via EconDash (2026-27 projections)
+real_gdp_growth_pct,MYS,3.3,9.0,3.6,5.2,5.2,5.2,4.6,IMF WEO Oct 2026 via EconDash (2026-27 projections)
+cpi_inflation_pct,KHM,2.9,5.3,2.1,0.8,2.4,,,World Bank WDI FP.CPI.TOTL.ZG via EconDash
+cpi_inflation_pct,IDN,1.6,4.1,3.7,2.3,1.9,3.3,2.8,IMF WEO via EconDash
+cpi_inflation_pct,MYS,2.5,3.4,2.5,1.8,1.4,2.2,1.9,IMF WEO via EconDash
+fdi_net_inflows_usd_bn,KHM,3.48,3.58,3.96,4.39,5.10,,,World Bank WDI BX.KLT.DINV.CD.WD via EconDash
+fdi_pct_gdp_2025,KHM,,,,,9.9,,,World Bank via EconDash
+fdi_pct_gdp_2025,IDN,,,,,1.6,,,World Bank via EconDash
+fdi_pct_gdp_2025,MYS,,,,,4.6,,,World Bank via EconDash
+fdi_pct_gdp_2025,VNM,,,,,4.3,,,World Bank via EconDash
+fdi_pct_gdp_2025,THA,,,,,3.2,,,World Bank via EconDash
