@@ -1,0 +1,35 @@
+level,indicator,value,unit,period,label,source,url
+Global,Agricultural and fish consumption value growth over the decade,12.5,%,2026-2035,Forecast,OECD-FAO Agricultural Outlook 2026-2035,https://www.wam.ae/en/article/17ar0fm-global-agricultural-fisheries-production-projected
+Global,Agricultural and fisheries production growth over the decade,13,%,2026-2035,Forecast,OECD-FAO Agricultural Outlook 2026-2035,https://www.oecd.org/en/publications/oecd-fao-agricultural-outlook-2026-2035_47874669-en
+Global,Share of global food consumption growth from Southeast Asia (some reports include India),39,%,2026-2035,Forecast,OECD-FAO via WAM and Wikifarmer,https://wikifarmer.com/library/en/article/southeast-asia-food-demand-2035
+Global,Halal food and beverage market (low estimate),880,US$ bn,2026,Vendor estimate,Mordor Intelligence,https://www.mordorintelligence.com/industry-reports/halal-food-beverages-market
+Global,Halal food and beverage market growth (Mordor),8.55,% a year,2026-2031,Vendor estimate,Mordor Intelligence,https://www.mordorintelligence.com/industry-reports/halal-food-beverages-market
+Regional,Asia-Pacific halal food and beverage market,524,US$ bn,2026,Vendor estimate,Food & Hotel Asia (secondary),https://www.foodnhotelasia.com/blog/fnb/halal-economy-size-western-brands-asia/
+Regional,Asia-Pacific halal food and beverage growth,9.2,% a year,2026-2031,Vendor estimate,Food & Hotel Asia (secondary),https://www.foodnhotelasia.com/blog/fnb/halal-economy-size-western-brands-asia/
+Regional,Indonesia real GDP growth,5.1,%,2027,Forecast,IMF WEO Oct 2026 via EconDash,https://econdash.org
+Regional,Malaysia real GDP growth,4.6,%,2027,Forecast,IMF WEO Oct 2026 via EconDash,https://econdash.org
+Regional,Indonesia foreign halal bodies with mutual recognition (BPJPH),114,institutions,2026,Actual,Antara / BPJPH,https://en.antaranews.com/news/406626/indonesia-expands-international-halal-recognition-to-three-countries
+Regional,Malaysia-Cambodia bilateral trade expected,1,US$ bn,2026,Forecast,Bernama,https://bernama.com/en/world/news.php?id=2623115
+Cambodia,Real GDP growth (forecast range midpoint),4.5,%,2027,Forecast,IMF 4.0 to ADB 5.0 (see economic outlook),https://www.imf.org/en/news/articles/2026/09/28/pr26307-cambodia-imf-executive-board-concludes-2026-article-iv-consultation
+Cambodia,Agricultural exports,6.46,US$ bn,2025,Actual,MAFF via The Star,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/25/rising-business-cambodia039s-agricultural-products-exports-up-73-per-cent-in-2025
+Cambodia,Agricultural export growth,7.3,%,2025,Actual,MAFF via The Star,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/25/rising-business-cambodia039s-agricultural-products-exports-up-73-per-cent-in-2025
+Cambodia,Fruit export growth,16.4,%,Jan-Sep 2026,Actual,The Star,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/15/cambodia039s-key-fruit-exports-jump-164-in-jan-sept
+Cambodia,Processed fruit and vegetables value growth,6,%,2026,Vendor estimate,Euromonitor,https://www.euromonitor.com/processed-fruit-and-vegetables-in-cambodia/report
+Cambodia,Foodservice market growth,8.9,% a year,2026-2031,Vendor estimate,Mordor Intelligence,https://www.mordorintelligence.com/industry-reports/cambodia-foodservice-market-growth
+Cambodia,Online food sales,63,US$ m,2025,Vendor estimate,ECDB,https://ecdb.com/resources/sample-data/market/kh/food
+Cambodia,Online food sales growth,22.5,% a year,2026,Vendor estimate,ECDB (20-25% range),https://ecdb.com/resources/sample-data/market/kh/food
+Cambodia,Social media user identities,14.6,million,Oct 2026,Actual,DataReportal Digital 2027,https://datareportal.com/reports/digital-2027-cambodia
+Cambodia,Social media users as share of population,80.5,%,Oct 2026,Actual,DataReportal Digital 2027,https://datareportal.com/reports/digital-2027-cambodia
+Cambodia,Facebook ad audience,16.0,million,Feb 2026,Actual,NapoleonCat,https://stats.napoleoncat.com/facebook-users-in-cambodia/2026/02/
+Cambodia,Formally registered SMEs (MISTI),44795,firms,2025,Actual,Vietstock / MISTI,https://en.vietstock.vn/2026/03/over-1200-new-smes-formally-registered-last-year-52000-629483.htm
+Cambodia,New SMEs registered,1262,firms,2025,Actual,Vietstock / MISTI,https://en.vietstock.vn/2026/03/over-1200-new-smes-formally-registered-last-year-52000-629483.htm
+Cambodia,SME sales growth after Thai-goods boycott (F&B led),40,%,2026,Reported,Asia News Network,https://asianews.network/?p=282932
+Cambodia,Ready-built factory rent Phnom Penh,2.90,US$/m2/month,Q3 2026,Actual,APS via Cambodia Investment Review,https://cambodiainvestmentreview.com/2026/10/13/aps-q3-2026-update-cambodias-property-market-splits-as-industrial-expansion-outpaces-housing-and-retail-recovery/
+Cambodia,Net FDI inflows,5.1,US$ bn,2025,Actual,World Bank via EconDash,https://econdash.org/chart/foreign-direct-investment-of-gdp/KHM
+WBID,Occupancy of existing space (signed),62,%,Start 2027,Mgmt,Business Proposal Rev8,
+WBID,Occupancy plan,75,%,2027,Mgmt,Business Proposal Rev8,
+WBID,Vacant leasable space,1667,m2,Start 2027,Mgmt,Business Proposal Rev8 (Logistics 567 + Business Center 1100),
+WBID,Pipeline under discussion (HPC + Unique Noble),3200,m2,Dec 2026,Mgmt,Weekly marketing report W4 (lower bound),
+WBID,SME registry in lead workbook,31359,firms,2026,Mgmt,WBID lead workbook,
+WBID,Revenue,45862,US$,2026 estimate,Mgmt,Budget Plan V4,
+WBID,Revenue (Base),108489,US$,2027,Mgmt,Budget Plan V4,

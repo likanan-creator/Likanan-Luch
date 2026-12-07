@@ -1,0 +1,48 @@
+id,parent,label,detail
+root,,WBID 2027,From a landlord to Cambodia's food-SME and halal processing cluster
+eco,root,Economic outlook,Cambodia GDP 2027: 4.0-5.0% (IMF to ADB)
+eco1,eco,"Growth slows, then recovers",2026 3.0-4.5%; 2027 4.0-5.0%; tourism slump and fuel costs
+eco2,eco,FDI stays high,"$5.1bn in 2025, 9.9% of GDP, top of ASEAN peers"
+eco3,eco,Region steady,"Indonesia 5.1%, Malaysia 4.6% in 2027 (IMF)"
+eco4,eco,Risk: LDC graduation,Trade preferences end; zones must compete on more than cost
+mkt,root,Market,Food keeps growing; processing capacity lags
+mkt1,mkt,Agri exports $6.46bn,+7.3% in 2025; fruit +16.4% Jan-Sep 2026
+mkt2,mkt,Processing gap,Much output leaves raw; agro-industry ~10% of projects
+mkt3,mkt,Policy tailwind,Agri-Food Industrial Park framework (May 2026); MSME strategy 2026-2030
+mkt4,mkt,Rent at market,RBF $2.90/m2 (Q3 2026); WBID $3.12
+dem,root,Demand,"Global, regional, Cambodia, WBID"
+dem1,dem,Global,Food consumption +12.5% by 2035; halal F&B $0.9tn+ growing 4-9%/yr
+dem2,dem,Regional,SE Asia ~39% of food demand growth; Indonesia halal import rule from Oct 2026
+dem3,dem,Cambodia,44.8k registered SMEs; 14.6M social media users; food e-commerce +20-25%
+dem4,dem,WBID,"62% occupied; 1,667 m2 vacant; 3,200+ m2 pipeline for Building 9"
+dem5,dem,SME mindset,"Cash-tight, small units, short leases, need licences and buyers"
+swot,root,SWOT,Where WBID stands
+sw1,swot,Strengths,Halal anchor (HPC); plug-and-play units; Worldbridge backing; Kandal site next to Phnom Penh market
+sw2,swot,Weaknesses,Cash-negative even when full; 2026 revenue 42% of budget; $651k accrued interest
+sw3,swot,Opportunities,Processing gap; AIP framework; Indonesia and Malaysia halal links; Building 9 at 46% breakeven
+sw4,swot,Threats,Cheap shophouses and big landlords; new AIPs; slower GDP; fuel costs
+comp,root,Competition,The real rival is the shophouse
+comp1,comp,Status quo,Home and shophouse production
+comp2,comp,Landlords,Kandal boxes at ~$2.60/m2
+comp3,comp,Parks and SEZs,"PPSEZ, Le Urban Eco Park, C-01, ~60 SEZs"
+comp4,comp,New AIPs,Rival and possible partner
+intl,root,International outreach,Remote halal cluster with Indonesia and Malaysia
+intl1,intl,Malaysia,Halal know-how and investors; cashew processing; trade >$1bn
+intl2,intl,Indonesia,Mandatory halal imports; BPJPH recognises 114+ foreign bodies
+intl3,intl,Remote cluster,"Sister-park MOUs, shared certification, joint buyer days"
+exp,root,Expense priorities,$167k cash cost; $18.5k savings (Est.)
+exp1,exp,Protect,"Marketing $12.4k and travel, refocused on conversion"
+exp2,exp,Phase,"Second hire starts at 1,500 m2 under LOI"
+exp3,exp,Optimise,Upkeep -20% via tender and deferral
+exp4,exp,Recover,Utilities recharge to common areas
+sol,root,Solutions,Five workstreams
+sol1,sol,Marketing,"Conversion funnel in Khmer on Facebook, TikTok, Telegram; site tours; m2 KPIs"
+sol2,sol,Investment,Building 9 go on LOIs and deposits; loan-to-equity first
+sol3,sol,Partnerships,"HPC, Khmer Enterprise, SME Bank, universities, ID/MY halal parks"
+sol4,sol,Budget and finance,Fund to Downside ($111k after actions); release quarterly on milestones
+sol5,sol,Revenue streams,Rent + recharge + micro-suites + halal desk + events + Building 9
+road,root,2027 roadmap,Quarter by quarter
+road1,road,Q1,Building 9 decision; facility; funnel live; cost tender
+road2,road,Q2,Micro-suites and halal desk open; 3 MOUs
+road3,road,Q3,MIHAS and Jakarta; 75% occupancy
+road4,road,Q4,Buyer day; 2028 budget; Building 9 build start
