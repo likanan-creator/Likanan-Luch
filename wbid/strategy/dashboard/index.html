@@ -38,7 +38,7 @@
 
 <div class="w-wrap">
   <h1 class="w-title">WBID 2027 strategy: mind map and demand dashboard</h1>
-  <p class="w-lede" id="takeaway">WBID is <b data-draw="k-occ" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Occupancy of existing space (signed)">—</b>% occupied going into 2027, with <b data-draw="k-vac" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Vacant leasable space">—</b> m² vacant, while food demand grows at every level. The plan: fill what exists, pre-let Building 9, and cut 2027 shareholder funding in the Base case to <b data-draw="k-fund" class="dash-skeleton" data-source="scenarios" data-field="funding_after_actions" data-where="scenario=Base">—</b> through savings and new service revenue.</p>
+  <p class="w-lede" id="takeaway">WBID is <b data-draw="k-occ" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Occupancy of existing space (signed)">—</b>% occupied going into 2027, with <b data-draw="k-vac" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Vacant leasable space">—</b> m² vacant, while food demand grows at every level. The plan: fill what exists, pre-let Building 9, and plan funding for two years, not one. The Rev8 model puts 2027 shareholder funding at <b data-draw="k-fund" class="dash-skeleton" data-source="scenarios" data-field="shareholder_funding" data-where="scenario=Plan">—</b> once hidden costs are counted; the cumulative need peaks at <b data-draw="k-peak" class="dash-skeleton" data-source="cash_path" data-field="plan_cumulative" data-where="year=2028">—</b> at end-2028 and Building 9 repays it by 2031.</p>
 
   <div class="w-tabs" role="tablist">
     <button class="w-tab" role="tab" data-tab="mindmap" aria-selected="true">Mind map</button>
@@ -125,7 +125,8 @@
     <div class="w-grid">
       <div class="w-card" id="tile-cost"><p class="w-cap">2027 cash operating cost, Base</p><p class="w-k">$<span data-draw="k-cost" class="dash-skeleton" data-source="exp_totals" data-field="budget" data-row="0">—</span></p><p class="w-cap">Management budget</p></div>
       <div class="w-card" id="tile-save"><p class="w-cap">Savings identified (estimate)</p><p class="w-k">$<span data-draw="k-save" class="dash-skeleton" data-source="exp_totals" data-field="saving" data-row="0">—</span></p><p class="w-cap">Phased hire, upkeep tender, utilities recharge</p></div>
-      <div class="w-card" id="tile-down"><p class="w-cap">Facility to request (Downside after actions)</p><p class="w-k"><span data-draw="k-down" class="dash-skeleton" data-source="scenarios" data-field="funding_after_actions" data-where="scenario=Downside">—</span></p><p class="w-cap">Released quarterly on lease milestones</p></div>
+      <div class="w-card" id="tile-down"><p class="w-cap">2027 tranche to request (Downside after savings)</p><p class="w-k"><span data-draw="k-down" class="dash-skeleton" data-source="scenarios" data-field="funding_after_actions" data-where="scenario=Downside">—</span></p><p class="w-cap">Part of a two-year envelope, released quarterly on lease milestones</p></div>
+      <div class="w-card" id="tile-hidden"><p class="w-cap">Hidden cash costs, 2027 and 2028</p><p class="w-k">$<span data-draw="k-h27" class="dash-skeleton" data-source="hidden_totals" data-field="y2027" data-row="0">—</span> + $<span data-draw="k-h28" class="dash-skeleton" data-source="hidden_totals" data-field="y2028" data-row="0">—</span></p><p class="w-cap">Outside the operating budget, but cash out (Rev8)</p></div>
     </div>
     <div class="w-grid2" style="margin-top:var(--cds-gap-md)">
       <div class="w-card" id="exp-chart">
@@ -135,23 +136,36 @@
         <p class="w-cap">US$, 2027 management Base. Three lines are over 80% of the total.</p>
       </div>
       <div class="w-card" id="fund-chart">
-        <h3>Shareholder funding needed, before and after actions</h3>
-        <div class="w-legend"><span><i style="background:var(--cds-chart-muted)"></i>Before actions</span><span><i data-c="0"></i>After actions (estimate)</span></div>
+        <h3>2027 shareholder funding by case</h3>
+        <div class="w-legend"><span><i style="background:var(--cds-chart-muted)"></i>Rev8 model, incl. hidden costs</span><span><i data-c="0"></i>After $18.5k savings (estimate)</span><span><i data-c="1"></i>Net of Building 9 deposits</span></div>
         <div class="w-chart" data-source="scenarios"><div data-draw="fund-bars" class="dash-skeleton" style="min-height:220px"></div></div>
-        <p class="w-cap">US$, 2027. Actions: $18.5k savings plus about $6.5k net from four new service revenues. Current transfers are $60k a year.</p>
+        <p class="w-cap">US$, 2027. Downside is an estimate (budget path with revenue at $93k). Budget path = existing buildings, no actions. Plan = six Rev8 actions plus Building 9; only the Plan receives the $30k HPC and Unique Noble deposits. Current transfers are $60k a year.</p>
       </div>
     </div>
     <div class="w-card" id="exp-table" style="margin-top:var(--cds-gap-md)">
       <h3>Expense priorities and actions</h3>
       <div class="w-tw"><table class="w-table" data-source="expenses" data-row-key="line"><thead><tr><th data-field="line">Line</th><th data-field="budget_2027">2027 Base</th><th data-field="tier">Priority</th><th data-field="action">Action</th><th data-field="saving_est">Saving (est.)</th></tr></thead><tbody data-draw="exp-rows"></tbody></table></div>
     </div>
+    <div class="w-grid2" style="margin-top:var(--cds-gap-md)">
+      <div class="w-card" id="cash-chart">
+        <h3>Cumulative shareholder funding, 2027–2031</h3>
+        <div class="w-legend"><span><i data-c="0"></i>Plan with Building 9</span><span><i style="background:var(--cds-chart-muted)"></i>Budget path, no Building 9</span></div>
+        <div class="w-chart" data-source="cash_path"><div data-draw="cash-lines" class="dash-skeleton" style="min-height:240px"></div></div>
+        <p class="w-cap">US$, cumulative cash result after hidden costs (Rev8 model). Below zero is money shareholders must put in. 2028 is the heaviest year.</p>
+      </div>
+      <div class="w-card" id="hidden-table">
+        <h3>Hidden cash costs and what to do</h3>
+        <div class="w-tw"><table class="w-table" data-source="hidden_costs" data-row-key="item"><thead><tr><th data-field="item">Item</th><th data-field="y2027">2027</th><th data-field="y2028">2028</th><th data-field="tier">Priority</th><th data-field="action">Action</th></tr></thead><tbody data-draw="hidden-rows"></tbody></table></div>
+        <p class="w-cap">Rev8 model. Infrastructure ($120k) and defects ($45k) have no quotation yet: the biggest lever.</p>
+      </div>
+    </div>
     <h2 class="w-h2">Solutions in five workstreams</h2>
     <div class="w-grid2" id="solutions">
       <div class="w-card"><h3>Marketing</h3><p>Sell compliance and buyers, not square metres. Khmer conversion funnel on Facebook, TikTok and Telegram; monthly open house; KPIs in tours, m² under LOI and m² signed.</p></div>
-      <div class="w-card"><h3>Investment</h3><p>Building 9 conditional go by 31 January 2027 on LOIs and deposits for at least 46%. Convert shareholder loans to equity before new debt. Seek blended and green finance; no new capex on existing buildings.</p></div>
+      <div class="w-card"><h3>Investment</h3><p>Building 9 conditional go by 31 January 2027 on LOIs and deposits for at least 46%. Named tenants give only 48% of the 2029 rent the plan assumes, so the go needs a lease-up plan for the rest. Convert shareholder loans to equity before new debt; seek blended and green finance.</p></div>
       <div class="w-card"><h3>Partnerships</h3><p>HPC halal desk; Khmer Enterprise, SME Bank and ARDB for tenant finance; MISTI and CDC for registration and AIP status; a university food lab; packaging suppliers; Malaysian and Indonesian halal parks.</p></div>
-      <div class="w-card"><h3>Budget and finance</h3><p>Fund to the Downside, run to the Base. 13-week cash forecast, quarterly reforecast, and lease terms that hedge timing and energy costs.</p></div>
-      <div class="w-card"><h3>Revenue streams</h3><p>Rent and utilities recharge, plus SME micro-suites, a halal and compliance service desk, training and buyer-day sponsorship, a service charge on new leases, and Building 9 rent from August 2028.</p></div>
+      <div class="w-card"><h3>Budget and finance</h3><p>Two-year envelope tied to the Building 9 decision: about $112k for 2027 and a $316k peak at end-2028, repaid by 2031. Quote the unquoted infrastructure and defects work, 13-week cash forecast, and lease terms that hedge timing and energy costs.</p></div>
+      <div class="w-card"><h3>Revenue streams</h3><p>Rent and utilities recharge, plus the six Rev8 actions: Logistics Center lease, small offices in the Business Center, fee services including the halal desk with HPC, utilities on new units, a +5% Parts Station review and faster collection (+$16.9k revenue in 2027, $35.1k a year from 2028). Building 9 rent from August 2028.</p></div>
     </div>
   </section>
 
@@ -163,7 +177,7 @@
     </div>
   </section>
 
-  <details id="notes"><summary>Labels and limits</summary><p class="w-cap">Actual = ledger or published statistic. Mgmt = WBID management plan or model. Est. = estimate with method in the strategy pack. Vendor = market-research estimate. Savings and new-revenue figures are estimates. Indonesian recognition of a Cambodian halal certifier is not yet confirmed.</p></details>
+  <details id="notes"><summary>Labels and limits</summary><p class="w-cap">Actual = ledger or published statistic. Mgmt = WBID management plan or model. Est. = estimate with method in the strategy pack. Vendor = market-research estimate. Savings and the Downside are estimates; funding, hidden costs and the six actions come from the Rev8 business plan model (management, unaudited). Indonesian recognition of a Cambodian halal certifier is not yet confirmed.</p></details>
 </div>
 
 <script>
@@ -199,6 +213,12 @@ window.W = {
     };
   }
 };
+dash.calc('hidden_totals', {
+  inputs: ['hidden_costs'],
+  title: 'Hidden cash costs, totals',
+  description: 'Sum of hidden cash costs in 2027 and 2028 across items (Rev8 model)',
+  fn: (hidden_costs) => [{ y2027: d3.sum(hidden_costs, (r) => +r.y2027), y2028: d3.sum(hidden_costs, (r) => +r.y2028) }]
+});
 dash.calc('exp_totals', {
   inputs: ['expenses'],
   title: 'Expense totals 2027',
@@ -249,7 +269,10 @@ textDraw('k-gdp', 'demand', byInd('Real GDP growth (forecast range midpoint)'), 
 textDraw('k-fdi', 'demand', byInd('Net FDI inflows'), (r) => d3.format('.1f')(+r.value));
 textDraw('k-agri', 'demand', byInd('Agricultural exports'), (r) => d3.format('.2f')(+r.value));
 textDraw('k-rent', 'demand', byInd('Ready-built factory rent Phnom Penh'), (r) => d3.format('.2f')(+r.value));
-textDraw('k-fund', 'scenarios', (r) => r.scenario === 'Base', (r) => W.money(+r.funding_after_actions));
+textDraw('k-fund', 'scenarios', (r) => r.scenario === 'Plan', (r) => W.money(+r.shareholder_funding));
+textDraw('k-peak', 'cash_path', (r) => r.year === '2028', (r) => W.money(-r.plan_cumulative));
+textDraw('k-h27', 'hidden_totals', () => true, (r) => d3.format(',.0f')(r.y2027));
+textDraw('k-h28', 'hidden_totals', () => true, (r) => d3.format(',.0f')(r.y2028));
 textDraw('k-down', 'scenarios', (r) => r.scenario === 'Downside', (r) => W.money(+r.funding_after_actions));
 textDraw('k-cost', 'exp_totals', () => true, (r) => d3.format(',.0f')(r.budget));
 textDraw('k-save', 'exp_totals', () => true, (r) => d3.format(',.0f')(r.saving));
@@ -396,20 +419,45 @@ dash.draw('fund-bars', (el) => {
   if (!rows) { el.textContent = W.failed('scenarios') ? 'Could not load.' : '—'; if (W.failed('scenarios')) W.done(el); return; }
   W.done(el);
   const { svg, w, h, m } = frame(el, 220, 48);
-  svg.attr('role', 'img').attr('aria-label', 'Grouped bars of 2027 shareholder funding before and after actions by scenario');
-  const x = d3.scaleBand(rows.map((r) => r.scenario), [m.l, w - m.r]).padding(0.3);
-  const xi = d3.scaleBand(['shareholder_funding', 'funding_after_actions'], [0, x.bandwidth()]).padding(0.08);
+  svg.attr('role', 'img').attr('aria-label', 'Grouped bars of 2027 shareholder funding by case: Rev8 model, after savings, and net of deposits');
+  const keys = ['shareholder_funding', 'funding_after_actions', 'funding_net_of_deposits'];
+  const fill = { shareholder_funding: 'var(--cds-chart-muted)', funding_after_actions: dash.colors[0], funding_net_of_deposits: dash.colors[1] };
+  const x = d3.scaleBand(rows.map((r) => r.scenario), [m.l, w - m.r]).padding(0.25);
+  const xi = d3.scaleBand(keys, [0, x.bandwidth()]).padding(0.08);
   const y = d3.scaleLinear([0, d3.max(rows, (r) => +r.shareholder_funding)], [h - m.b, m.t]).nice();
   svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x));
   svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('$.2~s')));
   const tip = W.tip(el.parentElement);
   const g = svg.selectAll('g.s').data(rows).join('g').attr('transform', (r) => `translate(${x(r.scenario)},0)`);
-  g.selectAll('rect').data((r) => [['shareholder_funding', +r.shareholder_funding], ['funding_after_actions', +r.funding_after_actions]]).join('rect')
+  const vals = (r) => keys.map((k) => [k, +r[k]]);
+  g.selectAll('rect').data(vals).join('rect')
     .attr('x', (d) => xi(d[0])).attr('width', xi.bandwidth()).attr('y', (d) => y(d[1])).attr('height', (d) => y(0) - y(d[1]))
-    .style('fill', (d) => (d[0] === 'funding_after_actions' ? dash.colors[0] : 'var(--cds-chart-muted)'));
-  g.selectAll('text').data((r) => [['shareholder_funding', +r.shareholder_funding], ['funding_after_actions', +r.funding_after_actions]]).join('text')
-    .attr('x', (d) => xi(d[0]) + xi.bandwidth() / 2).attr('y', (d) => y(d[1]) - 4).attr('text-anchor', 'middle').style('font-size', '11px').text((d) => d3.format('$.3~s')(d[1]));
-  g.on('pointermove', (ev, r) => tip.show(ev, [r.scenario, `Revenue ${W.money(+r.revenue)}`, `Before actions ${W.money(+r.shareholder_funding)}`, `After actions ${W.money(+r.funding_after_actions)}`])).on('pointerleave', () => tip.hide());
+    .style('fill', (d) => fill[d[0]]);
+  g.selectAll('text').data(vals).join('text')
+    .attr('x', (d) => xi(d[0]) + xi.bandwidth() / 2).attr('y', (d) => y(d[1]) - 4).attr('text-anchor', 'middle').style('font-size', '10px').text((d) => d3.format('$.3~s')(d[1]));
+  g.on('pointermove', (ev, r) => tip.show(ev, [r.scenario, `Revenue ${W.money(+r.revenue)}`, `Rev8 model ${W.money(+r.shareholder_funding)}`, `After savings ${W.money(+r.funding_after_actions)}`, `Net of deposits ${W.money(+r.funding_net_of_deposits)}`, r.source])).on('pointerleave', () => tip.hide());
+});
+dash.draw('cash-lines', (el) => {
+  const rows = W.ok('cash_path');
+  if (!rows) { el.textContent = W.failed('cash_path') ? 'Could not load.' : '—'; if (W.failed('cash_path')) W.done(el); return; }
+  W.done(el);
+  const { svg, w, h, m } = frame(el, 240, 56);
+  svg.attr('role', 'img').attr('aria-label', 'Line chart of cumulative shareholder funding 2027 to 2031, plan with Building 9 against budget path');
+  const x = d3.scalePoint(rows.map((r) => r.year), [m.l, w - m.r]).padding(0.3);
+  const all = rows.flatMap((r) => [+r.plan_cumulative, +r.budget_path_cumulative]);
+  const y = d3.scaleLinear([Math.min(0, d3.min(all)), Math.max(0, d3.max(all))], [h - m.b, m.t]).nice();
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('$.2~s')));
+  svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--color-border-line)');
+  const series = [['plan_cumulative', dash.colors[0]], ['budget_path_cumulative', 'var(--cds-chart-muted)']];
+  series.forEach(([k, c]) => {
+    svg.append('path').datum(rows).attr('d', d3.line((r) => x(r.year), (r) => y(+r[k]))).style('fill', 'none').style('stroke', c).style('stroke-width', 2);
+    svg.selectAll(null).data(rows).join('circle').attr('cx', (r) => x(r.year)).attr('cy', (r) => y(+r[k])).attr('r', 3.5).style('fill', c);
+  });
+  const tip = W.tip(el.parentElement);
+  svg.selectAll(null).data(rows).join('rect').attr('x', (r) => x(r.year) - x.step() / 2).attr('width', x.step()).attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'transparent')
+    .on('pointermove', (ev, r) => tip.show(ev, [r.year, `Plan: year ${W.money(+r.plan_cash_result)}, cumulative ${W.money(+r.plan_cumulative)}`, `Budget path: year ${W.money(+r.budget_path_cash_result)}, cumulative ${W.money(+r.budget_path_cumulative)}`, `Hidden cash costs (plan) ${W.money(+r.hidden_cash_costs)}`]))
+    .on('pointerleave', () => tip.hide());
 });
 </script>
 
@@ -448,6 +496,15 @@ dash.draw('exp-rows', (tb) => {
   tb.replaceChildren(...rows.map((r) => {
     const tr = document.createElement('tr');
     cell(tr, r.line); cell(tr, W.money(+r.budget_2027), 'n'); cell(tr, r.tier.slice(2)); cell(tr, r.action || '–'); cell(tr, +r.saving_est ? W.money(+r.saving_est) : '–', 'n');
+    return tr;
+  }));
+});
+dash.draw('hidden-rows', (tb) => {
+  const rows = W.ok('hidden_costs');
+  if (!rows) { emptyRow(tb, 5, W.failed('hidden_costs') ? 'Could not load.' : 'Loading…'); return; }
+  tb.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.item);
+    cell(tr, r.item); cell(tr, +r.y2027 ? W.money(+r.y2027) : '–', 'n'); cell(tr, +r.y2028 ? W.money(+r.y2028) : '–', 'n'); cell(tr, r.tier.slice(2)); cell(tr, r.action);
     return tr;
   }));
 });

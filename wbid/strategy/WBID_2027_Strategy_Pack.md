@@ -1,6 +1,6 @@
 # WBID 2027 strategy pack
 
-WorldBridge Industrial Developments Co., Ltd (WBID), SME and agro-processing cluster, Kandal. Prepared 7 December 2026. It builds on `wbid/WBID_Benchmarking_and_2027_Scenarios.md` (performance 2021–2026, breakeven, 2027 scenarios).
+WorldBridge Industrial Developments Co., Ltd (WBID), SME and agro-processing cluster, Kandal. Prepared 7 December 2026. It builds on `wbid/WBID_Benchmarking_and_2027_Scenarios.md` (performance 2021–2026, breakeven, 2027 scenarios). **Finance figures were rebuilt on 7 December 2026 from `WBID_Cluster_Business_Plan_Model_2027-2031_Rev8.xlsx`** (the Rev8 model); section 1a lists what changed.
 
 Written from four seats: the **marketing strategist** (who buys, why, through which channel), the **long-term strategy and sustainability CEO** (asset, capital and runway), the **economist** (macro and sector demand) and the **finance lead** (cash, priorities, funding).
 
@@ -14,9 +14,24 @@ Written from four seats: the **marketing strategist** (who buys, why, through wh
 2. **The existing buildings cannot pay their way, even when full** (breakeven 99–106% occupancy). Building 9 breaks even at 46%, and HPC plus Unique Noble alone reach that. **So the 2027 strategy has one spine: fill what exists, pre-let Building 9, and stop the cash burn growing while that happens.**
 3. **Marketing: sell compliance and buyers, not square metres.** The real competitor is the shophouse. A food SME moves to WBID when it needs a licence, halal or food-safety readiness, or a buyer that a shophouse cannot give. Run a Khmer-language conversion funnel (Facebook, TikTok, Telegram) measured in site tours, m² under LOI and m² signed.
 4. **International: build a remote halal cluster with Indonesia and Malaysia.** Malaysia brings halal know-how and investors; Indonesia brings a 280M-person halal market that now requires recognised certificates. WBID plus HPC is the Cambodian processing node in that network.
-5. **Finance: fund to the Downside, run to the Base, and close $25k of the gap yourself.** $18.5k of cost savings plus about $6.5k net from four new service revenues (Est.) cut 2027 shareholder funding to about **$111k / $89k / $79k** (Downside / Base / Upside), against $136k / $114k / $104k before actions. Ask for a $111k facility released quarterly on lease milestones, and put a loan-to-equity conversion to the Board before Building 9 adds new debt.
+5. **Finance: plan for two years, not one, and close what you can yourself.** The Rev8 model shows 2027 shareholder funding of **$112.9k** once $64.8k of hidden cash costs are counted (overdue bills, K4 materials, Building 9 construction interest). This pack's $18.5k of savings (Est.) brings that to **$94.3k**, and the $30k of HPC and Unique Noble deposits to about **$64k net**. But **2028 is the heavy year: $202.7k**, so the cumulative need peaks at **$315.6k at end-2028** and is repaid in 2031. Without Building 9 (budget path) the need never stops: $414.7k by 2031. Ask the Board for a two-year envelope tied to the Building 9 go decision, released quarterly on lease milestones, and put a loan-to-equity conversion to the Board before Building 9 adds new debt.
 
 The mind map, economic outlook, demand dashboard and roadmap are also on one shareable page (link in the pull request).
+
+## 1a. What changed with the Rev8 model (7 December 2026)
+
+| Item | Earlier pack | Now (Rev8 model) | Why |
+|---|---|---|---|
+| 2027 shareholder funding, main case | $89k (Base, after actions) | $112.9k Plan; $94.3k after this pack's savings; $64.4k net of deposits | Rev8 counts $64.8k of hidden cash costs the budget leaves out, and Building 9 construction interest from 2027 ($11.2k) |
+| Funding horizon | 2027 only | 2027–2031: −$112.9k, −$202.7k, +$90.5k, +$188.5k, +$216.3k | 2028 carries $210.5k of hidden costs (defects $45k, infrastructure $60k, Building 9 launch $25k, construction interest $47.1k) |
+| Peak need and payback | not shown | $315.6k at end-2028; repaid 2031 | Building 9 profit from 2029 ($263k+) covers its 7% interest ($107.7k) 2.4 times |
+| No-Building-9 path | not shown | −$414.7k by 2031, never repaid | Existing buildings alone lose $18k–23k a year before hidden costs |
+| Revenue actions | Four estimated service streams, $6.5k net (Est.) | Six management actions: +$16.9k revenue, +$8.9k profit in 2027, $35.1k full year (Mgmt) | Rev8 has its own action plan; it replaces the pack's estimate. The halal desk sits inside its fee services |
+| Expense priorities | 2027 operating lines only | Operating lines plus nine hidden cash items (section 9) | Hidden costs are larger than any single operating line in 2027 and 2028 |
+| Building 9 breakeven | 46% occupancy | 36% at 2035 rents to cover cost, land and interest; 49% for a 7% return; 75% for 12% | Rev8 investment sheet. The 46% gate at opening rents is kept for the Board decision |
+| Building 9 lease-up risk | HPC and Unique Noble reach the gate | Named tenants are 3,200 m² (46%) and give $118k of the $246k 2029 lease revenue the plan assumes | **$128k a year (52%) must come from tenants not yet named** |
+| Building 9 return | 16.1% IRR (board case) | 15.0% after hidden costs; 14.6% with a replacement reserve | Rev8 hidden-cost analysis |
+| Book result | – | About −$953k in 2027 after depreciation and $651k of accrued shareholder interest | Memo only; supports the loan-to-equity conversion |
 
 ---
 
@@ -167,7 +182,7 @@ Targets for 2027 sit in the roadmap (section 11).
 |---|---|
 | Halal anchor tenant (HPC) and an emerging halal ecosystem | Existing buildings cash-negative even at 100% occupancy |
 | Plug-and-play units with metered utilities recharge | 2026 revenue about 42% of budget: forecast credibility |
-| Rent at market ($3.12 vs $2.90–3.05) with services on top | $651k a year accrued shareholder interest; $60k a year transfers vs $114k need |
+| Rent at market ($3.12 vs $2.90–3.05) with services on top | $651k a year accrued shareholder interest; $60k a year transfers vs $113k need in 2027 and $203k in 2028 |
 | Worldbridge Group backing; Kandal site next to the Phnom Penh market | 1,100 m² of vacant space is office, not production |
 | Lead registry of 31,359 SMEs | Small team; marketing spend not yet tied to conversion |
 
@@ -224,7 +239,9 @@ Peer occupancy and Kandal SME rents are not published; the strategist's next ste
 
 ## 9. Expense analysis and expense priorities (finance)
 
-2027 Mgmt Base cash cost is **$167,061**. Three lines are 82% of it, and two of them grow 88% on 2026.
+2027 Mgmt Base operating cost is **$167,061** (Rev8 budget path $167,122; the plan adds $8,067 for the six actions, to $175,189). Three lines are 82% of it, and two of them grow 88% on 2026.
+
+### 9.1 Operating lines
 
 | Line | 2027 Base | Share | vs 2026e | Priority | Action | Saving (Est.) |
 |---|---:|---:|---:|---|---|---:|
@@ -239,7 +256,26 @@ Peer occupancy and Kandal SME rents are not published; the strategist's next ste
 | Charity, communication, bank | 2,113 | 1% | – | 5 Fixed | – | 0 |
 | **Total** | **167,061** | | | | | **18,542** |
 
-Method and code: `analysis/expense_priority.py`; output `data/expense_priority_2027.csv`.
+Method and code: `analysis/expense_priority.py`; output `data/expense_priority_2027.csv`. The upkeep saving applies to cosmetic work only: the $15,000 defects share inside the 2027 budget stays.
+
+### 9.2 Hidden cash costs (Rev8 model)
+
+These are outside the operating budget but are cash out. They are **$64.8k in 2027 (51% of revenue) and $210.5k in 2028 (97%)**, $408.8k over five years.
+
+| Item | 2027 | 2028 | 2029–31 | Priority | Action |
+|---|---:|---:|---:|---|---|
+| Building 9 interest during construction | 11,216 | 47,109 | 0 | 2 Protect, phase | Draw the loan on progress; ask the lender to capitalise interest |
+| Overdue supplier bills | 26,000 | 26,000 | 0 | 5 Fixed | Agreed two-year schedule; no new arrears |
+| K4 landlord materials and repairs | 25,000 | 0 | 0 | 1 Protect | Committed to the HPC lease, which brings rent |
+| Infrastructure completion (no quotation) | 0 | 60,000 | 60,000 | 3 Optimise | Quotations in Q1 2027; build only what Building 9 needs |
+| Defects programme, remaining 75% | 0 | 45,000 | 0 | 3 Optimise | Tender and phase; tenant-facing defects first |
+| Building 9 launch cost | 0 | 25,000 | 0 | 2 Protect, phase | Release only against signed pre-lets |
+| Unpaid tenant bills | 2,541 | 4,344 | 29,420 | 4 Recover | Deposits on every lease; 98% collection adds about $3.8k cash in 2027 |
+| Building 9 group fee and prepaid tax | 0 | 1,788 | 34,912 | 5 Fixed | Ask the group to bundle services into the fee |
+| Building 9 insurance and property tax | 0 | 1,282 | 9,228 | 5 Fixed | Confirm rates |
+| **Total** | **64,758** | **210,523** | **133,560** | | |
+
+Data: `data/hidden_costs_2027_2031.csv`. The two "Optimise" items ($165k in 2028–29) are the biggest lever: neither has a quotation yet. Getting real quotes in Q1 2027, and phasing them to Building 9's needs, is worth more than every operating saving combined.
 
 **Priority rule.** Spend that brings a lease closer is protected; spend that can be recovered from tenants is recharged; spend that can wait for the Building 9 decision waits. The 2022 lesson ($81k marketing for about $13k revenue) says protect marketing only if it is measured in m².
 
@@ -257,7 +293,7 @@ Method and code: `analysis/expense_priority.py`; output `data/expense_priority_2
 
 ### 10.2 Investment
 
-- **Building 9: conditional go.** Approve by 31 Jan 2027 on condition of signed LOIs and deposits for at least 46% (about 3,200 m²); start construction in Q4 2027 for an August 2028 opening. Each month of delay costs about $13k (Rev8).
+- **Building 9: conditional go.** Approve by 31 Jan 2027 on condition of signed LOIs and deposits for at least 46% (about 3,200 m²); start construction in Q4 2027 for an August 2028 opening. Each month of delay costs about $13k (Rev8). Named tenants cover 46% of the area but **52% of the 2029 lease revenue the plan assumes ($128k) is still unnamed**, so the go decision should come with a lease-up plan for the rest (section 8 outreach, small units). Rev8 returns: 16.1% IRR board case, 15.0% after hidden costs, 14.6% with a replacement reserve; simple payback 2034, 2037 after land and interest.
 - **Capital structure first.** Convert shareholder loans (accrued interest $651k a year) to equity, or freeze interest, before Building 9 adds a 7% loan. Lenders will read the existing debt load.
 - **Blended and green finance.** Approach ADB and IFC SME and agri-food programmes, the Australian-backed AIP initiative and green-building or solar lenders; a no-capex solar PPA on Building 9's roof lowers tenants' power cost.
 - **No new capex on the existing buildings** beyond safety and the low-cost fit-out of micro-suites in the Business Center.
@@ -276,31 +312,37 @@ Method and code: `analysis/expense_priority.py`; output `data/expense_priority_2
 
 ### 10.4 Budget and finance
 
-- **Fund to the Downside, run to the Base.** Request a **$111k** 2027 shareholder facility (Downside after actions), released quarterly against lease milestones; Q1 is the heaviest quarter.
-- **Close $25k of the gap internally:** $18.5k savings (section 9) and about $6.5k net from new service revenue (Est.).
-- **Monthly 13-week cash forecast** and a variance review against the Base; reforecast at the end of each quarter.
+- **Ask for a two-year envelope, tied to the Building 9 decision.** 2027 needs $112.9k gross ($94.3k after savings, about $64k net of deposits); 2028 needs $202.7k; the cumulative peak is $315.6k at end-2028 (about $286k after deposits). Release it quarterly against lease milestones. Size the 2027 tranche to the Downside after savings (**$112k**).
+- **Close the gap internally where you can:** $18.5k operating savings (section 9.1, Est.), the six Rev8 actions (+$8.9k profit in 2027, already in the Plan), 98% collection (+$3.8k), and quotations on the $165k of unquoted infrastructure and defects work (section 9.2).
+- **Monthly 13-week cash forecast** and a variance review against the Plan; reforecast at the end of each quarter.
 - **Lease terms as hedges:** start-date penalties, rent-free periods with fixed end dates, CPI or 3% annual step-ups, utilities at cost plus 10%.
 
-| 2027 | Downside | Base | Upside |
+| 2027 shareholder funding | Downside (Est.) | Budget path (Mgmt) | Plan (Mgmt) |
 |---|---:|---:|---:|
-| Revenue | $93,000 | $108,489 | $127,059 |
-| Shareholder funding, before actions | $136,000 | $114,000 | $104,000 |
-| Shareholder funding, after actions (Est.) | **$111,000** | **$89,000** | **$79,000** |
+| Revenue | $93,000 | $110,131 | $127,059 |
+| Funding needed (Rev8, incl. hidden costs) | $130,629 | $113,498 | $112,888 |
+| After $18.5k savings (Est.) | **$112,087** | **$94,956** | **$94,346** |
+| Net of Building 9 deposits | – | – | **$64,395** |
+| 2028 funding needed | – | $155,960 | $202,701 |
+| Cumulative by 2031 | – | −$414,651 (never repaid) | +$179,672 (repaid 2031) |
+
+Downside = budget path with revenue at the earlier Downside ($93k). Budget path = existing buildings only, no actions, no Building 9. Plan = six actions plus Building 9 from August 2028. Data: `data/scenarios_2027.csv`, `data/cash_path_2027_2031.csv`.
 
 ### 10.5 Revenue streams
 
 | Stream | 2027 | 2028+ | Note |
 |---|---|---|---|
-| Rent, existing buildings | Core ($97.7k Base incl. HPC K4 and lease-up) | Grows to 92% occupancy by 2030 | Mgmt |
-| Utilities recharge (cost + 10%) | $10.8k | Extend to common areas | Mgmt |
-| SME micro-suites and hot desks (Business Center) | $3.6k gross (Est.) | Incubator to feed Building 9 | 10 desks × $60 × 6 months |
-| Halal and compliance service desk (with HPC) | $4.5k gross (Est.) | Scales with ID/MY cluster | 15 files × $300 |
-| Training, buyer days, sponsorship | $4.0k gross (Est.) | Annual events calendar | 4 events × $1k |
-| Service charge on new leases | $1.0k gross (Est.) | All leases at renewal | $0.20/m²/month |
-| Building 9 rent | – | From Aug 2028; breakeven at 46% | Investor Model |
+| Rent and fees, existing buildings | $112.5k lease revenue (Plan) | Grows to 92% occupancy by 2030 | Mgmt Rev8 |
+| Utilities recharge (cost + 10%) | $11.3k | $12.0k by 2030; extend to common areas ($13.7k not recharged today) | Mgmt Rev8 |
+| Logistics Center lease (567 m²) | $9.4k revenue, $7.6k profit | $10.5k a year | Rev8 action 1 |
+| Small offices in the Business Center (20–50 m²) | $3.8k revenue, $2.5k profit | $18.0k a year; incubator that feeds Building 9 | Rev8 action 2 |
+| Fee services, including the halal and compliance desk with HPC | $3.3k revenue, $1.7k profit | $4.3k a year | Rev8 action 3 |
+| Parts Station +5% rent review | – | $1.5k a year from 2029 | Rev8 action 5 |
+| Building 9 rent and other income | – | $42.9k (2028) to $284k (2031) lease; $1.8k to $36k other | Mgmt Rev8 |
+| Training, buyer days, sponsorship | Not in Rev8 | Test in 2027 as an upside | Est. |
 | Later options | – | Cold storage, co-packing line, pallet storage, solar resale | To test in 2028 |
 
-New 2027 streams: $13.1k gross, counted at 50% ($6.55k) for direct cost and ramp-up (Est.).
+All six Rev8 actions: +$16.9k revenue and +$8.9k profit in 2027, $35.1k a year from 2028. Data: `data/plan_actions_2027.csv`.
 
 ---
 
@@ -309,16 +351,17 @@ New 2027 streams: $13.1k gross, counted at 50% ($6.55k) for direct cost and ramp
 | Quarter | Workstream | Milestone | KPI | Target |
 |---|---|---|---|---|
 | Q1 | Investment | Building 9 decision by 31 Jan, on LOIs and deposits | m² under LOI, Building 9 | 3,200 |
-| Q1 | Finance | Shareholder facility; loan-to-equity paper | Facility | $111k |
+| Q1 | Finance | Two-year facility tied to Building 9 go; loan-to-equity paper; quotations for infrastructure and defects | 2027 tranche / two-year peak | $112k / $316k |
 | Q1 | Marketing | Funnel live: Khmer Facebook and TikTok ads, Telegram line, tour booking | Site tours a month | 12 |
 | Q1 | Expenses | Upkeep tender; sub-metering; second hire on hold | Cash cost run-rate vs Base | −10% |
-| Q2 | Revenue | Micro-suites and halal desk open | Paying desks and files | 10 |
+| Q1 | Revenue | Logistics Center 567 m² signed (Rev8 action 1); Parts Station renewal with +5% review | m² signed | 567 |
+| Q2 | Revenue | Small offices and fee services (incl. halal desk) open | Paying small offices and service files | 10 |
 | Q2 | Partnerships | MOUs: HPC desk, SME finance partner, university lab | Signed MOUs | 3 |
 | Q2 | International | Remote cluster pitch pack; first virtual meetings | Qualified foreign leads | 10 |
 | Q3 | International | MIHAS (Kuala Lumpur) and Jakarta mission | Foreign LOIs | 1,000 m² |
 | Q3 | Marketing | Logistics Center let; Business Center 25% let | Existing occupancy | 75% |
 | Q3 | Investment | Building 9 design; lender term sheet; second hire if 1,500 m² under LOI | Term sheet | 1 |
-| Q4 | Revenue | Buyer day and training series | Sponsor income | $4k |
+| Q4 | Revenue | Buyer day and training series (upside, not in Rev8) | Sponsor income | $4k |
 | Q4 | Finance | 2028 budget on actuals | Funding used vs facility | ≤100% |
 | Q4 | Investment | Building 9 construction start | Building 9 pre-let | ≥46% |
 
@@ -331,6 +374,6 @@ New 2027 streams: $13.1k gross, counted at 50% ($6.55k) for direct cost and ramp
 - Market-size figures for halal and food come from research vendors whose estimates differ by a factor of three or more; they show direction, not size.
 - No social-listening data exists yet for WBID; section 5.2 sets up the measure rather than reporting one.
 - Competitor rents come from one listing and published averages; peer occupancy for Kandal is not published.
-- Savings and new-revenue figures are this pack's estimates with the method shown, not management numbers. The 50% haircut on new revenue is judgement.
+- Operating savings and the Downside are this pack's estimates with the method shown. Revenue actions, hidden costs, cash path and Building 9 returns are from the Rev8 model (management, unaudited); the model itself was not re-audited here.
 - Indonesian recognition of a Cambodian halal certifier was not found in public sources and must be confirmed with HPC before outreach promises it.
-- WBID figures come from management files (Budget Plan V4, Business Proposal Rev8, Building 9 Investor Model) and are unaudited.
+- WBID figures come from management files (Budget Plan V4, Business Proposal Rev8, Rev8 business plan model, Building 9 Investor Model) and are unaudited.

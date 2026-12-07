@@ -1,4 +1,4 @@
-scenario,revenue,shareholder_funding,funding_after_actions
-Downside,93000,136000,111000
-Base,108489,114000,89000
-Upside,127059,104000,79000
+scenario,revenue,shareholder_funding,funding_after_actions,funding_net_of_deposits,source
+Downside,93000,130629,112087,112087,Est.: budget path with revenue at the earlier Downside
+Budget path,110131,113498,94956,94956,"Mgmt Rev8: existing buildings, no actions, no Building 9"
+Plan,127059,112888,94346,64395,Mgmt Rev8: six actions plus Building 9 from Aug 2028
