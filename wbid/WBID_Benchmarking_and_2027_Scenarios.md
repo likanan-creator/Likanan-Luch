@@ -13,8 +13,8 @@ Lenses used: marketing strategist (demand and conversion), long-term-strategy an
 1. **Revenue is growing fast but from almost zero.** Ledger revenue went from $12.6k (2022) to $22.1k (2025) and an estimated $45.9k (2026), +108% on 2025. Cambodia's economy grew about 5% a year over the same period. WBID's growth comes from signing leases, not from the macro tide.
 2. **The cluster still does not cover its cash costs.** Revenue covered 5% of cash operating cost in 2022, 20% in 2025 and about 50% in 2026 (Est.). The 2027 Mgmt Base reaches 65%. EBITDA has been negative every year, and so has net result once $255k depreciation and $615k–651k accrued shareholder interest are added.
 3. **Forecast credibility is the biggest risk.** 2026 revenue will land at about 42% of the approved budget ($45.9k against $110.5k). The 2027 Base ($108.5k) is almost the same number again, so it needs the signed leases to start on time.
-4. **WBID's rent is at the market rate, so volume is the gap, not price.** Liquinex pays about $3.12/m²/month, against $2.90–3.05 for ready-built factories in Phnom Penh. WBID breaks even on cash at about **4,300–4,600 m² leased**. 2027 Base revenue is the equivalent of about 3,100 m² at market rent (Est.).
-5. **2027 range (Est.):** revenue **$93k / $108k / $149k** (Downside / Base / Upside). Shareholder funding needed is **$136k / $114k / $87k**, against $60k of current transfers ($5,000 a month). Probability-weighted, about **$112k revenue and $115k funding**.
+4. **WBID's rent is at the market rate, so volume is the gap, not price.** Liquinex pays about $3.12/m²/month, against $2.90–3.05 for ready-built factories in Phnom Penh. WBID breaks even on cash at about **4,300–4,600 m² leased**, which is **99–106% of the 4,363 m² of existing leasable space**. Occupancy is 62% on signed leases going into 2027. So the existing buildings cannot cover their cash cost even when full: Building 9 (6,992 m², from August 2028) is the route to break-even, not a side project.
+5. **2027 range (Est.):** revenue **$93k / $108k / $127k** (Downside / Base / Upside). Shareholder funding needed is **$136k / $114k / $104k**, against $60k of current transfers ($5,000 a month). Probability-weighted, about **$108k revenue and $119k funding**. The Upside is WBID's own six-action 2027 improvement plan (Business Proposal Rev8); the HPC and Unique Noble expansions do not fit the existing buildings and land in 2028 with Building 9.
 
 ![Revenue vs cash cost](outputs/wbid_revenue_vs_cost.svg)
 
@@ -90,11 +90,15 @@ The Cambodia 2026–27 forecasts were cut during 2026 because of oil prices from
 | Premium vs market | +2% to +8% | – | Est. |
 | Leased area needed to cover 2027 cash cost | **about 4,300 m²** at $3.12; about 4,630 m² at $2.90 | – | Est.: (cash cost − utilities recharge) ÷ 12 ÷ rent ÷ (1 − 3% group fee) |
 | Leased-equivalent area in 2027 Mgmt Base | about 3,100 m² | – | Est.: revenue ÷ 12 ÷ $2.90 |
+| Existing leasable space | **4,363 m²**: 2,696 m² signed (five leases) + Logistics Center 567 m² + Business Center 1,100 m², both vacant | – | Mgmt (Business Proposal Rev8) |
+| Occupancy | **62%** signed going into 2027; 75% in the 2027 plan (3,259 m²); 92% by 2030–2031 (4,033 m²) | – | Mgmt (Rev8 plan path) |
+| Break-even as occupancy of existing space | **99%** at $3.12; 106% at $2.90 | – | Est. |
+| Building 9 breakeven occupancy | 36% | – | Mgmt (Rev8, board case) |
 | Building 9 build cost | $220/m² (6,992 m², $1.54M) | – | Mgmt (Building 9 technical reference) |
 
-**Strategist's read.** WBID is priced at or slightly above the market, with a service layer (halal ecosystem, plug-and-play, cluster services) that justifies a small premium. Discounting rent would not fix the P&L. The lever is **filling about 1,200–1,500 more m² at today's rate**. The HPC 1,200 m² expansion alone is most of that gap.
+**Strategist's read.** WBID is priced at or slightly above the market, with a service layer (halal ecosystem, plug-and-play, cluster services) that justifies a small premium. Discounting rent would not fix the P&L. The lever is volume, but the existing buildings run out of space before they reach break-even: only 1,667 m² is vacant, and 1,100 m² of it is office space. Filling all of it gets the existing space to Profit (Revenue − Opex) from 2028 in WBID's plan, but not to cash break-even. The production tenants in the pipeline (HPC 1,200–1,500 m², Unique Noble 2,000 m²) need Building 9.
 
-**Data gap.** I did not find WBID's total leasable area or current occupancy in the files read. With it, the break-even can be stated as an occupancy percentage. Please add it, or point me to the file that has it.
+**Data gap closed.** Leasable area and occupancy come from `WBID_Cluster_Business_Proposal_2027-2031_Rev8.docx` (24 Nov 2026).
 
 ---
 
@@ -105,32 +109,34 @@ Method: start from management's Base budget, tenant by tenant ([`data/wbid_2027_
 | FY2027, US$ | Downside | Base | Upside |
 |---|---:|---:|---:|
 | Macro anchor (Cambodia GDP) | about 4.0% (IMF) | about 4.9% (WB Jun / AMRO) | about 5.0% (ADB) |
-| Revenue | 93,276 | 108,489 | 148,922 |
-| Cash operating cost | 170,287 | 167,061 | 178,192 |
-| EBITDA | (77,011) | (58,572) | (29,270) |
-| Revenue cover of cash cost | 55% | 65% | 84% |
-| Collections | 83,948 (90%) | 103,065 (95%) | 141,476 (95%) |
-| **Shareholder funding required** | **136,339** | **113,996** | **86,716** |
-| Gap above current $60k a year transfers | 76,339 | 53,996 | 26,716 |
+| Revenue | 93,276 | 108,489 | 127,059 |
+| Cash operating cost | 170,287 | 167,061 | 175,189 |
+| EBITDA | (77,011) | (58,572) | (48,130) |
+| Revenue cover of cash cost | 55% | 65% | 73% |
+| Collections | 83,948 (90%) | 103,065 (95%) | 120,706 (95%) |
+| **Shareholder funding required** | **136,339** | **113,996** | **104,483** |
+| Gap above current $60k a year transfers | 76,339 | 53,996 | 44,483 |
+| Existing space leased (occupancy) | 2,696 m² (62%) | about 2,900 m² (66%) | 3,259 m² (75%) |
 | Probability weight | 30% | 50% | 20% |
 
-Probability-weighted: revenue about $112k, EBITDA about ($58k), funding about $115k.
+Probability-weighted: revenue about $108k, EBITDA about ($62k), funding about $119k.
 
 **What drives each case**
 
 - **Downside.** The oil shock persists and SMEs defer capex. HPC K4 opens in June instead of March (−$6.9k). There is no new lease-up (−$6.7k). Utilities recharge falls 15%, collections slip to 90%, and energy-linked upkeep and utilities rise 5% (+$3.7k). The 30% weight reflects 2026, when revenue landed at 42% of budget.
 - **Base.** Management V3 Base: the five signed leases plus 60% lease-up of the logistics and business-centre space from July. It reconciles exactly to the Budget Plan V4 ($108,489 revenue, $113,996 funding).
-- **Upside.** The agro-processing push lands. HPC takes its 1,200 m² expansion from July and Unique Noble 2,000 m² from October, both at $2.90 (+$38.3k). Utilities recharge rises 20%. Costs add 10% upkeep for fit-out and a $5k roadshow. Both deals are in active negotiation (weekly report, 28 Nov), so this is a plausible, not a stretch, case.
+- **Upside.** WBID's own 2027 improvement plan (Business Proposal Rev8) lands: the signed lease terms including BGM's 92 m² (+$1.6k), then six actions that fill the space WBID already owns (lease the whole Logistics Center, small offices in the Business Center, fee services, utilities recharge, faster collection) (+$16.9k). Opex rises to $175.2k for marketing, agent fees and service delivery. The board paper's own cash result is ($112.9k) because it also deducts hidden costs (backlog bills, repairs) that this model treats as the same $51k of overdue payables and capex in every case.
+- **Why the earlier Upside was dropped.** The first version put HPC's 1,200 m² expansion (July) and Unique Noble's 2,000 m² (October) into 2027, for $149k revenue. Rev8 shows neither fits the existing buildings: the largest free block is the 1,100 m² Business Center, which is office space. Both are planned as Building 9 tenants from August 2028, where they would earn about 48% of its lease revenue.
 
-**Compared with management's own V3 scenarios:** Downside $96.0k / Base $108.5k / Upside $142.8k revenue, with funding of $145.5k / $114.0k / $94.5k. This analysis has a slightly deeper revenue downside but a smaller funding gap there, because it does not add the extra costs that V3's downside carries. Its upside is about $6k higher because it prices the two named deals at market rent.
+**Compared with management's own V3 scenarios:** Downside $96.0k / Base $108.5k / Upside $142.8k revenue, with funding of $145.5k / $114.0k / $94.5k. This analysis has a slightly deeper revenue downside but a smaller funding gap there, because it does not add the extra costs that V3's downside carries. Its upside is about $16k lower because the two named production deals cannot be housed until Building 9 opens.
 
 ---
 
 ## 6. What this means for the 2027 strategy pack
 
 1. **Finance: plan funding at the Downside, run operations to the Base.** Ask shareholders for a facility of about $135k for 2027, against $60k a year transferred now, released quarterly against lease milestones. Q1 is the heaviest month-block ($42k of funding in the Base).
-2. **CEO and sustainability: separate the operating question from the capital question.** The operating target is cash break-even at about 4,300 m² leased, reachable in 2028 if the Upside deals sign. The capital structure ($651k a year accrued interest) needs a Board decision, such as conversion of shareholder loans to equity, before Building 9 adds a 7% loan on top.
-3. **Marketing: every dollar is a lease-up dollar.** The $12.4k marketing budget and the two new hires should carry conversion KPIs: site tours booked, m² under LOI, m² signed. The target is 1,200–1,500 m² of new signed space in 2027. The 2022 lesson ($81k spent, about $13k revenue) argues for spending tied to the pipeline, not brand campaigns.
+2. **CEO and sustainability: separate the operating question from the capital question.** The existing 4,363 m² cannot reach cash break-even on its own (it would need 99% occupancy). Run it to WBID's plan path (75% in 2027, 92% by 2030), and treat the Building 9 decision (due by 31 January 2027, subject to letters of intent and deposits from HPC and Unique Noble) as the operating route to break-even. Each month of delay costs about $13k of cash (Rev8). The capital structure ($651k a year accrued interest) needs a Board decision, such as conversion of shareholder loans to equity, before Building 9 adds a 7% loan on top.
+3. **Marketing: every dollar is a lease-up dollar.** The $12.4k marketing budget and the two new hires should carry conversion KPIs: site tours booked, m² under LOI, m² signed. The target for 2027 is 563 m² more signed in the existing buildings (Logistics Center plus 25% of the Business Center), plus signed letters of intent for half of Building 9 by 31 March 2027. The 2022 lesson ($81k spent, about $13k revenue) argues for spending tied to the pipeline, not brand campaigns.
 4. **Economist: hedge the two macro channels.** For timing, build start-date penalties or rent-free periods that end on a fixed date into new leases. For energy, keep the cost-plus-10% utilities recharge and extend it to common-area fuel.
 5. **Partnerships: the ID/MY halal cluster is the differentiator.** Use HPC and Indonesia's October 2026 halal-labelling rule to pitch Cambodian halal processing capacity to Malaysian and Indonesian processors. That is the international-outreach thread for the strategy pack.
 
@@ -142,7 +148,7 @@ Probability-weighted: revenue about $112k, EBITDA about ($58k), funding about $1
 - The WBID revenue history has only four years with revenue, so no statistical elasticity to GDP is estimated, and none should be.
 - The scenario weights (30/50/20) are judgement, set from the 2026 budget miss and the forecasters' spread. They are not model outputs.
 - Market rents are published averages and asking rents. Peer occupancy for Phnom Penh industrial space was not available in the sources found.
-- Total leasable area and occupancy for WBID were not in the files read, so break-even is stated in m², not as a percentage.
+- Leasable area and occupancy are management figures from the Rev8 board proposal, not a site survey. The plan path to 92% occupancy is WBID's target, not an observed trend.
 
 ## Internal sources (owner's Google Drive)
 
@@ -150,3 +156,7 @@ Probability-weighted: revenue about $112k, EBITDA about ($58k), funding about $1
 - `WBID_W4_Weekly_Marketing_Report_28Nov2026-v4.docx`: pipeline (HPC 1,200 m², Unique Noble 2,000 m², Liquinex 858 m²)
 - `WBID_Building9_Financial_Model_Technical_Reference_2026-10.docx`: Building 9 cost and returns
 - `WBID_Cluster_Business_Proposal_2027-2031_Rev9_Economist_Style.docx`: 2027 improvement plan context
+
+## Internal sources (owner's iCloud Documents, WBID/2026)
+
+- `Business proposal and plan/Claude/20261124/WBID_Cluster_Business_Proposal_2027-2031_Rev8.docx`: existing leasable space (2,696 m² signed, 567 m² Logistics Center and 1,100 m² Business Center vacant), plan-path occupancy 2027–2031, six-action 2027 improvement plan ($127,059 revenue), Building 9 timing and tenants

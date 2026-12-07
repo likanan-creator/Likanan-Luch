@@ -25,6 +25,15 @@ OVERDUE_PAYABLES = 26000    # cleared in 2027 (budget V4)
 CAPEX = 25000               # K4 materials, concept design (budget V4)
 OPENING_CASH, MIN_CASH = 3000, 2000
 
+# Existing leasable space (WBID Cluster Business Proposal 2027-2031 Rev8, 24 Nov 2026,
+# iCloud Documents/WBID/2026/Business proposal and plan/Claude/20261124):
+# five signed leases on 2,696 m2; Logistics Center 567 m2 and Business Center 1,100 m2 vacant.
+SIGNED_M2 = 2696
+LOGISTICS_M2, BUSINESS_CENTER_M2 = 567, 1100
+EXISTING_LEASABLE_M2 = SIGNED_M2 + LOGISTICS_M2 + BUSINESS_CENTER_M2  # 4,363
+PLAN_LEASED_M2 = {2027: 3259, 2028: 3703, 2029: 3868, 2030: 4033, 2031: 4033}  # Rev8 plan path
+BUILDING9_M2 = 6992  # opens Aug 2028 (Rev8 board case)
+
 BASE = {  # FY2027 management Base (Budget Plan V4 / V3 model), US$
     "revenue": {
         "Parts Station": 29400,
@@ -93,16 +102,18 @@ SCENARIOS = [
     scenario(
         "Upside",
         rev_adj={
-            # HPC expansion 1,200 m2 from July at market rent
-            "HPC expansion 1,200 m2 (Jul)": 1200 * MARKET_RENT * 6,
-            # Unique Noble 2,000 m2 from October at market rent
-            "Unique Noble 2,000 m2 (Oct)": 2000 * MARKET_RENT * 3,
-            "Utilities recharged": 0.20 * 10767,
+            # Rev8 budget path: signed lease terms in place of V3 lease lines (incl. BGM 92 m2 billed all year)
+            "Signed-lease terms incl. BGM (Rev8)": 1642,
+            # Rev8 six-action 2027 improvement plan: lease the Logistics Center, small offices in the
+            # Business Center, fee services, utilities recharge, faster collection
+            "Six-action improvement plan (Rev8)": 16928,
         },
-        cost_adj={"fit_out_upkeep_+10%": 0.10 * BASE["upkeep"], "roadshow_marketing": 5000},
+        # Rev8 plan opex 175,189 (= 127,059 revenue + 48,130 loss); extra marketing, agent fees, service delivery
+        cost_adj={"improvement_plan_costs": 175189 - (BASE["cost_ex_group_fee"] + GROUP_FEE * 127059)},
         collection_rate=0.95,
-        notes="Cambodia 2027 GDP ~5.0% (ADB). Agro-processing push lands: HPC takes 1,200 m2 "
-              "from July and Unique Noble 2,000 m2 from October, both at $2.90/m2.",
+        notes="Cambodia 2027 GDP ~5.0% (ADB). WBID's own 2027 improvement plan (Business Proposal Rev8): "
+              "existing space leased rises to 3,259 m2 (75%). HPC 1,200 m2 and Unique Noble 2,000 m2 "
+              "cannot fit the existing buildings and move to Building 9 from Aug 2028.",
     ),
 ]
 
@@ -144,6 +155,12 @@ def breakeven():
         "premium_vs_market_3.05": round(LIQUINEX_MONTHLY_FULL / LIQUINEX_M2 / MARKET_RENT_ALT - 1, 3),
         "breakeven_leased_m2_at_2.90": round(lease_cost / 12 / MARKET_RENT / (1 - GROUP_FEE)),
         "breakeven_leased_m2_at_3.12": round(lease_cost / 12 / (LIQUINEX_MONTHLY_FULL / LIQUINEX_M2) / (1 - GROUP_FEE)),
+        "existing_leasable_m2": EXISTING_LEASABLE_M2,
+        "occupancy_signed_start_2027": round(SIGNED_M2 / EXISTING_LEASABLE_M2, 3),
+        "occupancy_plan_2027": round(PLAN_LEASED_M2[2027] / EXISTING_LEASABLE_M2, 3),
+        "occupancy_plan_2031": round(PLAN_LEASED_M2[2031] / EXISTING_LEASABLE_M2, 3),
+        "breakeven_occupancy_at_3.12": round(lease_cost / 12 / (LIQUINEX_MONTHLY_FULL / LIQUINEX_M2) / (1 - GROUP_FEE) / EXISTING_LEASABLE_M2, 3),
+        "breakeven_occupancy_at_2.90": round(lease_cost / 12 / MARKET_RENT / (1 - GROUP_FEE) / EXISTING_LEASABLE_M2, 3),
     }
 
 
