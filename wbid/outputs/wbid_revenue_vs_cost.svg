@@ -37,8 +37,8 @@
 <rect x="598.0" y="187.3" width="26.4" height="112.7" fill="#2563eb"/>
 <rect x="626.4" y="126.5" width="26.4" height="173.5" fill="#f59e0b"/>
 <text x="624.4" y="316" text-anchor="middle" fill="#374151">27 Base</text>
-<rect x="673.5" y="145.4" width="26.4" height="154.6" fill="#2563eb"/>
-<rect x="702.0" y="115.0" width="26.4" height="185.0" fill="#f59e0b"/>
+<rect x="673.5" y="168.1" width="26.4" height="131.9" fill="#2563eb"/>
+<rect x="702.0" y="118.1" width="26.4" height="181.9" fill="#f59e0b"/>
 <text x="700.0" y="316" text-anchor="middle" fill="#374151">27 Up</text>
 <rect x="530" y="34" width="10" height="10" fill="#2563eb"/><text x="545" y="43" fill="#374151">Revenue</text>
 <rect x="610" y="34" width="10" height="10" fill="#f59e0b"/><text x="625" y="43" fill="#374151">Cash operating cost</text>
