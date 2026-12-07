@@ -1,0 +1,10 @@
+Probability weights: {'Downside': 0.3, 'Base': 0.5, 'Upside': 0.2}
+Probability-weighted FY2027: {'revenue': 112012, 'cash_operating_cost': 170255, 'ebitda': -58243, 'shareholder_funding_required': 115243}
+Break-even and rent benchmark: {'liquinex_effective_rent_usd_m2_month': 3.12, 'premium_vs_market_2.90': 0.076, 'premium_vs_market_3.05': 0.023, 'breakeven_leased_m2_at_2.90': 4630, 'breakeven_leased_m2_at_3.12': 4304}
+Management V3 scenarios (rev, cost, ebitda, funding): {'Downside': (96021, 172085, -76064, 145468), 'Base': (108489, 167061, -58572, 113996), 'Upside': (142813, 174719, -31906, 94506)}
+
+Downside revenue streams: {'Parts Station': 29400, 'Liquinex': 30300, 'Halal Chicken (HPC K4)': 18738, 'HPC Office': 5686, 'New lease-up': 0, 'Utilities recharged': 9152}
+
+Base revenue streams: {'Parts Station': 29400, 'Liquinex': 30300, 'Halal Chicken (HPC K4)': 25678, 'HPC Office': 5686, 'New lease-up': 6658, 'Utilities recharged': 10767}
+
+Upside revenue streams: {'Parts Station': 29400, 'Liquinex': 30300, 'Halal Chicken (HPC K4)': 25678, 'HPC Office': 5686, 'New lease-up': 6658, 'Utilities recharged': 12920, 'HPC expansion 1,200 m2 (Jul)': 20880, 'Unique Noble 2,000 m2 (Oct)': 17400}
