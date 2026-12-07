@@ -2,7 +2,8 @@
 
 Reads the 2027 Mgmt Base cost lines from ../../data/wbid_pnl_2021_2027.csv,
 assigns each line a priority tier, applies the savings assumptions below,
-and writes data/expense_priority_2027.csv and data/funding_actions_2027.csv.
+and writes data/expense_priority_2027.csv, data/funding_actions_2027.csv and
+data/scenarios_2027.csv (funding figures from the Rev8 business plan model).
 All savings and new-revenue figures are estimates (Est.), not management numbers.
 """
 import csv, pathlib
@@ -47,32 +48,30 @@ with open(OUT / "expense_priority_2027.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
 savings = sum(r["saving_est"] for r in out)
 
-# New revenue streams in 2027 (Est., net contribution after direct cost)
-new_streams = [
-    ("SME micro-suites and hot desks in the Business Center", 3600, "10 desks x $60/month x 6 months"),
-    ("Halal and food-compliance service desk with HPC", 4500, "15 SMEs x $300 per licensing or halal file"),
-    ("Training, buyer days and sponsor fees", 4000, "4 events x $1,000 net sponsorship"),
-    ("Service charge on new leases", 1000, "$0.20/m2/month on new 2027 leases"),
-]
-gross_new = sum(v for _, v, _ in new_streams)
-net_new = round(gross_new * 0.5)  # 50% direct cost and ramp-up haircut (judgement)
-gap_close = savings + net_new
-
-scen = {"Downside": (93000, 136000), "Base": (108489, 114000), "Upside": (127059, 104000)}
+# Funding scenarios from WBID_Cluster_Business_Plan_Model_2027-2031_Rev8.xlsx (Mgmt).
+# Cash result = profit after land and interest, less hidden cash costs ("Plan 2027-2031" rows 31, 44).
+# The six 2027 Plan actions replace this pack's earlier estimate of new service revenue.
+DEPOSITS = 29951  # HPC and Unique Noble deposits on signing Building 9 ("Plan 2027-2031" row 33)
+scen = {
+    # name: (2027 revenue, 2027 shareholder funding, deposits, source)
+    "Downside": (93000, 113498 + (110131 - 93000), 0, "Est.: budget path with revenue at the earlier Downside"),
+    "Budget path": (110131, 113498, 0, "Mgmt Rev8: existing buildings, no actions, no Building 9"),
+    "Plan": (127059, 112888, DEPOSITS, "Mgmt Rev8: six actions plus Building 9 from Aug 2028"),
+}
 with open(OUT / "funding_actions_2027.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["item", "usd", "note"])
     for r in out:
         if r["saving_est"]:
             w.writerow([f"Saving: {r['line']}", r["saving_est"], r["saving_method"]])
-    for n, v, note in new_streams:
-        w.writerow([f"New revenue (gross): {n}", v, note])
-    w.writerow(["New revenue net contribution (50% haircut)", net_new, "judgement"])
-    w.writerow(["Total gap closed", gap_close, "savings + net new revenue"])
+    w.writerow(["Total savings (Est.)", savings, "on top of the Rev8 plan; not in the model"])
+    w.writerow(["Six 2027 Plan actions, profit (Mgmt)", 8861, "Rev8 '2027 Plan': +16,928 revenue, 8,067 cost; 35,108 full year"])
+    w.writerow(["Deposits on signing Building 9 (Mgmt)", DEPOSITS, "HPC and Unique Noble; Plan only"])
 with open(OUT / "scenarios_2027.csv", "w", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["scenario", "revenue", "shareholder_funding", "funding_after_actions"])
-    for k, (rev, fund) in scen.items():
-        w.writerow([k, rev, fund, round((fund - gap_close) / 1000) * 1000])
+    w.writerow(["scenario", "revenue", "shareholder_funding", "funding_after_actions", "funding_net_of_deposits", "source"])
+    for k, (rev, fund, dep, src) in scen.items():
+        after = fund - savings
+        w.writerow([k, rev, fund, after, after - dep, src])
 
-print("cash cost", round(total), "savings", savings, "gross new", gross_new, "net new", net_new, "gap closed", gap_close)
+print("cash cost", round(total), "savings", savings)

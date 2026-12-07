@@ -12,4 +12,4 @@ WBID (WorldBridge Industrial Developments) strategy work.
 - `wbid/strategy/WBID_2027_Strategy_Pack.md`: mind map, economic outlook, market and demand analysis, SWOT, competition, ID/MY remote halal cluster, expense priorities, solutions and 2027 roadmap.
 - `wbid/strategy/data/`: the tables behind it (also used by the shareable dashboard).
 - `wbid/strategy/analysis/expense_priority.py`: expense tiers, savings and funding after actions.
-- `wbid/strategy/dashboard/index.html`: source of the shareable mind map and demand dashboard (https://claude.ai/artifact/GP8EcvSS9UaKxbNNyCZBdb).
+- `wbid/strategy/dashboard/index.html`: source of the shareable mind map and demand dashboard (https://claude.ai/artifact/5KfxEpmxDMGfMmWAj7bND4). Figures rebuilt from the Rev8 business plan model on 7 Dec 2026; the published page loads the scripts as separate files s1.js to s7.js, in the order they appear here.
