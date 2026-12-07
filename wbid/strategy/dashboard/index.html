@@ -1,0 +1,464 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.w-wrap{display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.w-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.w-lede{color:var(--color-fg-muted);margin:0;max-width:62em}
+.w-tabs{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs);border-bottom:1px solid var(--color-border-line)}
+.w-tab{background:none;border:0;border-bottom:2px solid transparent;padding:var(--cds-pad-sm) var(--cds-pad-md);color:var(--color-fg-muted);cursor:pointer;font:inherit}
+.w-tab[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.w-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--cds-gap-md)}
+.w-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--cds-gap-md)}
+.w-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.w-card h3{margin:0 0 var(--cds-gap-sm);font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
+.w-card p{margin:0}
+.w-k{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.1}
+.w-cap{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.w-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-md) 0 var(--cds-gap-sm)}
+.w-chart{position:relative;min-height:240px;width:100%}
+.w-map{position:relative;overflow-x:auto;min-height:600px}
+.w-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 10px;font-size:var(--cds-font-size-caption);max-width:280px;z-index:5}
+.w-chart svg text,.w-map svg text{fill:var(--color-fg)}
+.w-chart .tick text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.w-chart .tick line,.w-chart .domain{stroke:var(--cds-chart-axis)}
+.w-tw{overflow-x:auto}
+.w-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body)}
+.w-table th,.w-table td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.w-table th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-caption)}
+.w-table td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.w-swot{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-md)}
+.w-swot .w-card{border-top:3px solid var(--color-border-line)}
+.w-pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line);white-space:nowrap}
+.w-hi{color:var(--color-bad)} .w-me{color:var(--color-warn)} .w-lo{color:var(--color-ok)}
+.w-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-sm)}
+.w-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:middle}
+.w-map .node{cursor:pointer}
+@media print{.w-tabs{display:none}.w-sec{display:block!important;break-before:page}}
+</style>
+
+<div class="w-wrap">
+  <h1 class="w-title">WBID 2027 strategy: mind map and demand dashboard</h1>
+  <p class="w-lede" id="takeaway">WBID is <b data-draw="k-occ" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Occupancy of existing space (signed)">—</b>% occupied going into 2027, with <b data-draw="k-vac" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Vacant leasable space">—</b> m² vacant, while food demand grows at every level. The plan: fill what exists, pre-let Building 9, and cut 2027 shareholder funding in the Base case to <b data-draw="k-fund" class="dash-skeleton" data-source="scenarios" data-field="funding_after_actions" data-where="scenario=Base">—</b> through savings and new service revenue.</p>
+
+  <div class="w-tabs" role="tablist">
+    <button class="w-tab" role="tab" data-tab="mindmap" aria-selected="true">Mind map</button>
+    <button class="w-tab" role="tab" data-tab="outlook" aria-selected="false">Economic outlook</button>
+    <button class="w-tab" role="tab" data-tab="demand" aria-selected="false">Demand</button>
+    <button class="w-tab" role="tab" data-tab="strategy" aria-selected="false">SWOT and competition</button>
+    <button class="w-tab" role="tab" data-tab="finance" aria-selected="false">Expenses and funding</button>
+    <button class="w-tab" role="tab" data-tab="roadmap" aria-selected="false">2027 roadmap</button>
+  </div>
+
+  <section class="w-sec" id="mindmap">
+    <p class="w-cap">Tap a branch to fold or open it. Point at any node for detail.</p>
+    <div class="w-map" id="map-box" data-source="mindmap"><div data-draw="map" class="dash-skeleton" style="min-height:600px"></div></div>
+  </section>
+
+  <section class="w-sec" id="outlook" hidden>
+    <div class="w-grid">
+      <div class="w-card" id="tile-gdp"><p class="w-cap">Cambodia GDP 2027, forecast midpoint</p><p class="w-k"><span data-draw="k-gdp" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Real GDP growth (forecast range midpoint)">—</span>%</p><p class="w-cap">IMF 4.0% to ADB 5.0%</p></div>
+      <div class="w-card" id="tile-fdi"><p class="w-cap">Net FDI inflows, 2025</p><p class="w-k">$<span data-draw="k-fdi" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Net FDI inflows">—</span>bn</p><p class="w-cap">9.9% of GDP, top of ASEAN peers</p></div>
+      <div class="w-card" id="tile-agri"><p class="w-cap">Agricultural exports, 2025</p><p class="w-k">$<span data-draw="k-agri" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Agricultural exports">—</span>bn</p><p class="w-cap">+7.3% on 2024</p></div>
+      <div class="w-card" id="tile-rent"><p class="w-cap">Ready-built factory rent, Q3 2026</p><p class="w-k">$<span data-draw="k-rent" class="dash-skeleton" data-source="demand" data-field="value" data-where="indicator=Ready-built factory rent Phnom Penh">—</span>/m²</p><p class="w-cap">Per month; WBID charges $3.12</p></div>
+    </div>
+    <div class="w-grid2" style="margin-top:var(--cds-gap-md)">
+      <div class="w-card" id="gdp-trend">
+        <h3>Real GDP growth: Cambodia slows in 2026, region steady</h3>
+        <div class="w-legend"><span><i data-c="0"></i>Cambodia</span><span><i data-c="1"></i>Indonesia</span><span><i data-c="2"></i>Malaysia</span></div>
+        <div class="w-chart" data-source="gdp_growth"><div data-draw="gdp-line" class="dash-skeleton" style="min-height:240px"></div></div>
+        <p class="w-cap">%. 2021–2025 actual; Cambodia 2026 is the World Bank Oct 2026 forecast and 2027 the forecasters' midpoint; Indonesia and Malaysia 2026–27 are IMF forecasts.</p>
+      </div>
+      <div class="w-card" id="gdp-forecasts">
+        <h3>Cambodia 2027 growth forecasts by institution</h3>
+        <div class="w-chart" data-source="gdp_forecasts"><div data-draw="fc-bars" class="dash-skeleton" style="min-height:240px"></div></div>
+        <p class="w-cap">% real GDP growth. The World Bank's October update gave 2026 only.</p>
+      </div>
+      <div class="w-card" id="wbid-perf">
+        <h3>WBID revenue against cash operating cost</h3>
+        <div class="w-legend"><span><i data-c="0"></i>Revenue</span><span><i style="background:var(--cds-chart-muted)"></i>Cash operating cost</span></div>
+        <div class="w-chart" data-source="performance"><div data-draw="perf-bars" class="dash-skeleton" style="min-height:260px"></div></div>
+        <p class="w-cap">US$. Ledger actuals 2021–2025, 2026 estimate, 2027 management Base.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-sec" id="demand" hidden>
+    <p class="w-lede">Demand cascades from global food growth to Southeast Asia, Cambodia's food exports and SMEs, and WBID's own pipeline. Vendor market sizes vary widely: read them as direction, not size.</p>
+    <div class="w-grid2" style="margin-top:var(--cds-gap-md)">
+      <div class="w-card" id="demand-global"><h3>Global</h3><div class="w-tw"><table class="w-table" data-source="demand" data-row-key="indicator"><thead><tr><th data-field="indicator">Indicator</th><th data-field="value">Value</th><th data-field="period">Period</th><th data-field="label">Label</th></tr></thead><tbody data-draw="d-Global"></tbody></table></div></div>
+      <div class="w-card" id="demand-regional"><h3>Regional (Indonesia, Malaysia, Asia-Pacific)</h3><div class="w-tw"><table class="w-table" data-source="demand" data-row-key="indicator"><thead><tr><th data-field="indicator">Indicator</th><th data-field="value">Value</th><th data-field="period">Period</th><th data-field="label">Label</th></tr></thead><tbody data-draw="d-Regional"></tbody></table></div></div>
+      <div class="w-card" id="demand-cambodia"><h3>Cambodia</h3><div class="w-tw"><table class="w-table" data-source="demand" data-row-key="indicator"><thead><tr><th data-field="indicator">Indicator</th><th data-field="value">Value</th><th data-field="period">Period</th><th data-field="label">Label</th></tr></thead><tbody data-draw="d-Cambodia"></tbody></table></div></div>
+      <div class="w-card" id="demand-wbid"><h3>WBID</h3><div class="w-tw"><table class="w-table" data-source="demand" data-row-key="indicator"><thead><tr><th data-field="indicator">Indicator</th><th data-field="value">Value</th><th data-field="period">Period</th><th data-field="label">Label</th></tr></thead><tbody data-draw="d-WBID"></tbody></table></div></div>
+    </div>
+    <div class="w-card" id="sme-mindset" style="margin-top:var(--cds-gap-md)">
+      <h3>The SME mindset, and what WBID's offer must answer</h3>
+      <div class="w-tw"><table class="w-table"><thead><tr><th>How food SMEs think</th><th>What WBID offers</th></tr></thead><tbody>
+        <tr><td>Cash first: rent is the fixed cost they fear</td><td>Units of 50–500 m², stepped rent, rent-free fit-out with a fixed end date, deposit in instalments</td></tr>
+        <tr><td>Grew on Facebook and TikTok; sells through Messenger and Telegram</td><td>Khmer short video and lead ads; Telegram and WhatsApp lead line with a 24-hour reply</td></tr>
+        <tr><td>Informal by default; registration feels like cost</td><td>Lead with what formality unlocks: licences, halal and food-safety readiness, buyers, bank finance</td></tr>
+        <tr><td>Trust comes from peers</td><td>Tenant video stories; referral fee for tenants who bring tenants</td></tr>
+        <tr><td>The owner does everything</td><td>Plug-and-play units and a service desk that handles the paperwork</td></tr>
+      </tbody></table></div>
+      <p class="w-cap" style="margin-top:var(--cds-gap-sm)">Social-media demand is tracked monthly from 2027: search and hashtag volume, lead-ad cost and lead-to-tour rate, registry match, and the pipeline in m². No listening data exists yet.</p>
+    </div>
+  </section>
+
+  <section class="w-sec" id="strategy" hidden>
+    <h2 class="w-h2">SWOT</h2>
+    <div class="w-swot" data-source="mindmap">
+      <div class="w-card" id="swot-s" style="border-top-color:var(--color-ok)"><h3>Strengths</h3><p data-draw="sw1" data-source="mindmap" data-field="detail" data-where="id=sw1" class="dash-skeleton">—</p></div>
+      <div class="w-card" id="swot-w" style="border-top-color:var(--color-bad)"><h3>Weaknesses</h3><p data-draw="sw2" data-source="mindmap" data-field="detail" data-where="id=sw2" class="dash-skeleton">—</p></div>
+      <div class="w-card" id="swot-o" style="border-top-color:var(--color-ok)"><h3>Opportunities</h3><p data-draw="sw3" data-source="mindmap" data-field="detail" data-where="id=sw3" class="dash-skeleton">—</p></div>
+      <div class="w-card" id="swot-t" style="border-top-color:var(--color-warn)"><h3>Threats</h3><p data-draw="sw4" data-source="mindmap" data-field="detail" data-where="id=sw4" class="dash-skeleton">—</p></div>
+    </div>
+    <h2 class="w-h2">Competition: the real rival is the shophouse</h2>
+    <div class="w-card" id="competition"><div class="w-tw"><table class="w-table" data-source="competition" data-row-key="competitor"><thead><tr><th data-field="competitor">Competitor</th><th data-field="location">Where</th><th data-field="what_they_offer">What they offer</th><th data-field="threat_to_wbid">Threat</th><th data-field="wbid_response">WBID response</th></tr></thead><tbody data-draw="comp"></tbody></table></div></div>
+    <h2 class="w-h2">Remote halal cluster with Indonesia and Malaysia</h2>
+    <div class="w-grid2" id="intl">
+      <div class="w-card"><h3>Malaysia</h3><p>Halal know-how and investors seeking a lower-cost ASEAN base; interest in cashew processing. Approach the Halal Development Corporation and halal parks, MATRADE and the embassy; exhibit at MIHAS in Kuala Lumpur.</p></div>
+      <div class="w-card"><h3>Indonesia</h3><p>Imported food needs halal certification from a BPJPH-recognised body since 18 October 2026. Confirm a recognised Cambodian certificate route with HPC first; then approach BPJPH, halal industrial estates and KADIN.</p></div>
+      <div class="w-card"><h3>The remote cluster</h3><p>Sister-park MOUs, shared buyer lists, investor referrals for firms wanting a Cambodian base, joint training and a yearly virtual cluster day. WBID plus HPC is the Cambodian processing node.</p></div>
+    </div>
+  </section>
+
+  <section class="w-sec" id="finance" hidden>
+    <div class="w-grid">
+      <div class="w-card" id="tile-cost"><p class="w-cap">2027 cash operating cost, Base</p><p class="w-k">$<span data-draw="k-cost" class="dash-skeleton" data-source="exp_totals" data-field="budget" data-row="0">—</span></p><p class="w-cap">Management budget</p></div>
+      <div class="w-card" id="tile-save"><p class="w-cap">Savings identified (estimate)</p><p class="w-k">$<span data-draw="k-save" class="dash-skeleton" data-source="exp_totals" data-field="saving" data-row="0">—</span></p><p class="w-cap">Phased hire, upkeep tender, utilities recharge</p></div>
+      <div class="w-card" id="tile-down"><p class="w-cap">Facility to request (Downside after actions)</p><p class="w-k"><span data-draw="k-down" class="dash-skeleton" data-source="scenarios" data-field="funding_after_actions" data-where="scenario=Downside">—</span></p><p class="w-cap">Released quarterly on lease milestones</p></div>
+    </div>
+    <div class="w-grid2" style="margin-top:var(--cds-gap-md)">
+      <div class="w-card" id="exp-chart">
+        <h3>Where the 2027 cash goes, by priority</h3>
+        <div class="w-legend" data-draw="tier-legend"></div>
+        <div class="w-chart" data-source="expenses"><div data-draw="exp-bars" class="dash-skeleton" style="min-height:300px"></div></div>
+        <p class="w-cap">US$, 2027 management Base. Three lines are over 80% of the total.</p>
+      </div>
+      <div class="w-card" id="fund-chart">
+        <h3>Shareholder funding needed, before and after actions</h3>
+        <div class="w-legend"><span><i style="background:var(--cds-chart-muted)"></i>Before actions</span><span><i data-c="0"></i>After actions (estimate)</span></div>
+        <div class="w-chart" data-source="scenarios"><div data-draw="fund-bars" class="dash-skeleton" style="min-height:220px"></div></div>
+        <p class="w-cap">US$, 2027. Actions: $18.5k savings plus about $6.5k net from four new service revenues. Current transfers are $60k a year.</p>
+      </div>
+    </div>
+    <div class="w-card" id="exp-table" style="margin-top:var(--cds-gap-md)">
+      <h3>Expense priorities and actions</h3>
+      <div class="w-tw"><table class="w-table" data-source="expenses" data-row-key="line"><thead><tr><th data-field="line">Line</th><th data-field="budget_2027">2027 Base</th><th data-field="tier">Priority</th><th data-field="action">Action</th><th data-field="saving_est">Saving (est.)</th></tr></thead><tbody data-draw="exp-rows"></tbody></table></div>
+    </div>
+    <h2 class="w-h2">Solutions in five workstreams</h2>
+    <div class="w-grid2" id="solutions">
+      <div class="w-card"><h3>Marketing</h3><p>Sell compliance and buyers, not square metres. Khmer conversion funnel on Facebook, TikTok and Telegram; monthly open house; KPIs in tours, m² under LOI and m² signed.</p></div>
+      <div class="w-card"><h3>Investment</h3><p>Building 9 conditional go by 31 January 2027 on LOIs and deposits for at least 46%. Convert shareholder loans to equity before new debt. Seek blended and green finance; no new capex on existing buildings.</p></div>
+      <div class="w-card"><h3>Partnerships</h3><p>HPC halal desk; Khmer Enterprise, SME Bank and ARDB for tenant finance; MISTI and CDC for registration and AIP status; a university food lab; packaging suppliers; Malaysian and Indonesian halal parks.</p></div>
+      <div class="w-card"><h3>Budget and finance</h3><p>Fund to the Downside, run to the Base. 13-week cash forecast, quarterly reforecast, and lease terms that hedge timing and energy costs.</p></div>
+      <div class="w-card"><h3>Revenue streams</h3><p>Rent and utilities recharge, plus SME micro-suites, a halal and compliance service desk, training and buyer-day sponsorship, a service charge on new leases, and Building 9 rent from August 2028.</p></div>
+    </div>
+  </section>
+
+  <section class="w-sec" id="roadmap" hidden>
+    <div class="w-card" id="roadmap-table">
+      <h3>2027 roadmap and implementation</h3>
+      <div class="w-tw"><table class="w-table" data-source="roadmap" data-row-key="quarter,workstream"><thead><tr><th data-field="quarter">Quarter</th><th data-field="workstream">Workstream</th><th data-field="milestone">Milestone</th><th data-field="kpi">KPI</th><th data-field="target">Target</th></tr></thead><tbody data-draw="road-rows"></tbody></table></div>
+      <p class="w-cap" style="margin-top:var(--cds-gap-sm)">Monthly one-page Board report: m² signed, m² under LOI, cash used against the facility, and the milestones due.</p>
+    </div>
+  </section>
+
+  <details id="notes"><summary>Labels and limits</summary><p class="w-cap">Actual = ledger or published statistic. Mgmt = WBID management plan or model. Est. = estimate with method in the strategy pack. Vendor = market-research estimate. Savings and new-revenue figures are estimates. Indonesian recognition of a Cambodian halal certifier is not yet confirmed.</p></details>
+</div>
+
+<script>
+window.W = {
+  num: (v) => (v === null || v === undefined || v === '' ? NaN : +v),
+  ok: (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; },
+  done: (el) => el.classList.remove('dash-skeleton'),
+  failed: (id) => ['error', 'missing'].includes(dash.data(id).status),
+  money: d3.format('$,.0f'),
+  fmtVal: (r) => {
+    const v = +r.value, u = r.unit || '';
+    if (u.startsWith('US$ bn')) return '$' + d3.format(',.2~f')(v) + 'bn';
+    if (u === 'US$ m') return '$' + d3.format(',.0f')(v) + 'M';
+    if (u === 'US$') return '$' + d3.format(',.0f')(v);
+    if (u.startsWith('US$/m2')) return '$' + d3.format('.2f')(v) + '/m²/mo';
+    if (u.startsWith('%')) return d3.format(',.4~f')(v) + (u === '%' ? '%' : '% a year');
+    if (u === 'm2') return d3.format(',.0f')(v) + ' m²';
+    return d3.format(',.4~f')(v) + ' ' + u;
+  },
+  tip(box) {
+    let t = box.querySelector(':scope > .w-tip');
+    if (!t) { t = document.createElement('div'); t.className = 'w-tip'; t.hidden = true; box.appendChild(t); }
+    return {
+      show(ev, lines) {
+        t.replaceChildren(...lines.filter(Boolean).map((l, i) => { const d = document.createElement('div'); d.textContent = l; if (i === 0) d.style.fontWeight = 600; return d; }));
+        t.hidden = false;
+        const b = box.getBoundingClientRect();
+        let x = ev.clientX - b.left + box.scrollLeft + 12, y = ev.clientY - b.top + 12;
+        if (x + 290 > box.scrollLeft + box.clientWidth) x = Math.max(4, x - 300);
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; }
+    };
+  }
+};
+dash.calc('exp_totals', {
+  inputs: ['expenses'],
+  title: 'Expense totals 2027',
+  description: 'Sum of 2027 Base budget and estimated savings across expense lines',
+  fn: (expenses) => [{ budget: d3.sum(expenses, (r) => +r.budget_2027), saving: d3.sum(expenses, (r) => +r.saving_est) }]
+});
+</script>
+
+<script>
+// legend swatches
+document.querySelectorAll('.w-legend i[data-c]').forEach((i) => { i.style.background = dash.colors[+i.dataset.c % dash.colors.length]; });
+</script>
+
+<script>
+// tabs
+(function () {
+  const tabs = document.querySelectorAll('.w-tab');
+  const open = (id) => {
+    let found = false;
+    tabs.forEach((t) => { const on = t.dataset.tab === id; if (on) found = true; t.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    if (!found) return;
+    document.querySelectorAll('.w-sec').forEach((s) => { s.hidden = s.id !== id; });
+    dash.setLink(id);
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => open(t.dataset.tab)));
+  const h = (location.hash || '').slice(1);
+  if (h) open(h);
+  window.addEventListener('beforeprint', () => document.querySelectorAll('.w-sec').forEach((s) => { s.hidden = false; }));
+  window.addEventListener('afterprint', () => { const cur = document.querySelector('.w-tab[aria-selected="true"]'); open(cur ? cur.dataset.tab : 'mindmap'); });
+})();
+</script>
+
+<script>
+// small text drawings
+function textDraw(name, src, pick, fmt) {
+  dash.draw(name, (el) => {
+    const rows = W.ok(src);
+    if (!rows) { el.textContent = '—'; if (W.failed(src)) W.done(el); return; }
+    const r = rows.find(pick);
+    el.textContent = r ? fmt(r) : '—';
+    W.done(el);
+  });
+}
+const byInd = (s) => (r) => r.indicator === s;
+textDraw('k-occ', 'demand', byInd('Occupancy of existing space (signed)'), (r) => d3.format('.0f')(+r.value));
+textDraw('k-vac', 'demand', byInd('Vacant leasable space'), (r) => d3.format(',.0f')(+r.value));
+textDraw('k-gdp', 'demand', byInd('Real GDP growth (forecast range midpoint)'), (r) => d3.format('.1f')(+r.value));
+textDraw('k-fdi', 'demand', byInd('Net FDI inflows'), (r) => d3.format('.1f')(+r.value));
+textDraw('k-agri', 'demand', byInd('Agricultural exports'), (r) => d3.format('.2f')(+r.value));
+textDraw('k-rent', 'demand', byInd('Ready-built factory rent Phnom Penh'), (r) => d3.format('.2f')(+r.value));
+textDraw('k-fund', 'scenarios', (r) => r.scenario === 'Base', (r) => W.money(+r.funding_after_actions));
+textDraw('k-down', 'scenarios', (r) => r.scenario === 'Downside', (r) => W.money(+r.funding_after_actions));
+textDraw('k-cost', 'exp_totals', () => true, (r) => d3.format(',.0f')(r.budget));
+textDraw('k-save', 'exp_totals', () => true, (r) => d3.format(',.0f')(r.saving));
+['sw1', 'sw2', 'sw3', 'sw4'].forEach((id) => textDraw(id, 'mindmap', (r) => r.id === id, (r) => r.detail));
+</script>
+
+<script>
+// mind map
+dash.draw('map', {
+  mount(el) { return { collapsed: new Set() }; },
+  update(el, st) {
+    const rows = W.ok('mindmap');
+    if (!rows) { el.textContent = W.failed('mindmap') ? 'The mind map could not load.' : '—'; if (W.failed('mindmap')) W.done(el); return; }
+    W.done(el);
+    const box = el.parentElement;
+    const tip = W.tip(box);
+    const root = d3.stratify().id((d) => d.id).parentId((d) => d.parent || null)(rows);
+    root.each((n) => { if (st.collapsed.has(n.id) && n.children) { n._c = n.children; n.children = null; } });
+    const W0 = Math.max(box.clientWidth, 820);
+    const leaves = root.leaves().length;
+    const H = Math.max(360, leaves * 26 + 40);
+    const colW = (W0 - 40) / 3.2;
+    d3.tree().size([H - 40, colW * 2])(root);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', W0).attr('height', H).attr('role', 'img')
+      .attr('aria-label', 'Mind map of the WBID 2027 strategy: economic outlook, market, demand, SWOT, competition, international outreach, expense priorities, solutions and roadmap');
+    const g = svg.append('g').attr('transform', 'translate(20,20)');
+    const branchColor = new Map();
+    (root.children || []).concat(root._c || []).forEach((b, i) => branchColor.set(b.id, dash.colors[i % dash.colors.length]));
+    const colorOf = (n) => { let a = n; while (a.depth > 1) a = a.parent; return a.depth === 0 ? 'var(--color-fg)' : branchColor.get(a.id); };
+    const x = (d) => (d.depth === 0 ? 0 : d.depth === 1 ? colW * 0.95 : colW * 2.0);
+    g.selectAll('path').data(root.links()).join('path')
+      .attr('fill', 'none').attr('stroke-width', 1.5).style('stroke', (d) => colorOf(d.target)).attr('stroke-opacity', 0.6)
+      .attr('d', (d) => `M${x(d.source) + (d.source.depth === 0 ? 110 : 150)},${d.source.x}C${(x(d.source) + x(d.target)) / 2 + 60},${d.source.x} ${(x(d.source) + x(d.target)) / 2 + 30},${d.target.x} ${x(d.target)},${d.target.x}`);
+    const node = g.selectAll('g.node').data(root.descendants()).join('g').attr('class', 'node')
+      .attr('transform', (d) => `translate(${x(d)},${d.x})`);
+    node.filter((d) => d.depth < 2).append('rect')
+      .attr('y', -13).attr('height', 26).attr('rx', 13)
+      .attr('width', (d) => (d.depth === 0 ? 110 : 150))
+      .style('fill', (d) => colorOf(d)).attr('fill-opacity', (d) => (d.depth === 0 ? 1 : 0.16))
+      .style('stroke', (d) => colorOf(d));
+    node.filter((d) => d.depth === 2).append('circle').attr('r', 4).style('fill', (d) => colorOf(d));
+    node.append('text').attr('dy', '0.35em')
+      .attr('x', (d) => (d.depth === 2 ? 9 : 10))
+      .style('font-size', (d) => (d.depth === 2 ? '12px' : '13px'))
+      .style('font-weight', (d) => (d.depth < 2 ? 600 : 400))
+      .style('fill', (d) => (d.depth === 0 ? 'var(--color-bg)' : 'var(--color-fg)'))
+      .text((d) => d.data.label + (d._c ? ' +' : ''));
+    node.on('pointermove', (ev, d) => tip.show(ev, [d.data.label, d.data.detail]))
+      .on('pointerleave', () => tip.hide())
+      .on('click', (ev, d) => {
+        if (d.depth !== 1) { tip.show(ev, [d.data.label, d.data.detail]); return; }
+        st.collapsed.has(d.id) ? st.collapsed.delete(d.id) : st.collapsed.add(d.id);
+        tip.hide(); dash.draw('map');
+      });
+  }
+});
+</script>
+
+<script>
+// charts
+function frame(el, h, ml) {
+  const w = Math.max(260, el.parentElement.clientWidth);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', w).attr('height', h);
+  return { svg, w, h, m: { t: 10, r: 16, b: 28, l: ml } };
+}
+dash.draw('gdp-line', (el) => {
+  const rows = W.ok('gdp_growth');
+  if (!rows) { el.textContent = W.failed('gdp_growth') ? 'Could not load.' : '—'; if (W.failed('gdp_growth')) W.done(el); return; }
+  W.done(el);
+  const { svg, w, h, m } = frame(el, 240, 32);
+  svg.attr('role', 'img').attr('aria-label', 'Line chart of real GDP growth 2021 to 2027 for Cambodia, Indonesia and Malaysia');
+  const keys = ['Cambodia', 'Indonesia', 'Malaysia'];
+  const x = d3.scalePoint(rows.map((r) => r.year), [m.l, w - m.r]);
+  const y = d3.scaleLinear([0, d3.max(rows, (r) => d3.max(keys, (k) => +r[k])) + 1], [h - m.b, m.t]).nice();
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(x.domain().filter((d, i) => w > 420 || i % 2 === 0)));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
+  keys.forEach((k, i) => {
+    svg.append('path').datum(rows).attr('fill', 'none').attr('stroke-width', 2).style('stroke', dash.colors[i])
+      .attr('d', d3.line().x((r) => x(r.year)).y((r) => y(+r[k])));
+  });
+  const tip = W.tip(el.parentElement);
+  svg.selectAll('rect.hit').data(rows).join('rect').attr('x', (r) => x(r.year) - x.step() / 2).attr('width', x.step()).attr('y', m.t).attr('height', h - m.t - m.b).attr('fill', 'transparent')
+    .on('pointermove', (ev, r) => tip.show(ev, [r.year, ...keys.map((k) => `${k}: ${r[k]}%`)])).on('pointerleave', () => tip.hide());
+});
+function hbars(el, rows, label, val, opts) {
+  const fmt = opts.fmt || ((v) => v);
+  const rowH = 26;
+  const probe = d3.select(el).append('svg').style('position', 'absolute').style('visibility', 'hidden');
+  const widest = d3.max(rows, (r) => { const t = probe.append('text').style('font-size', '12px').text(label(r)); const n = t.node().getComputedTextLength(); t.remove(); return n; }) || 80;
+  probe.remove();
+  const { svg, w, m } = frame(el, rows.length * rowH + 20, Math.min(widest + 10, 200));
+  svg.attr('role', 'img').attr('aria-label', opts.aria);
+  const x = d3.scaleLinear([0, d3.max(rows, val)], [m.l, w - m.r - 60]);
+  const g = svg.selectAll('g.r').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * rowH + 6})`);
+  g.append('text').attr('x', m.l - 6).attr('y', rowH / 2 - 2).attr('text-anchor', 'end').attr('dy', '0.35em').style('font-size', '12px').text(label);
+  g.append('rect').attr('x', m.l).attr('height', rowH - 8).attr('width', (r) => Math.max(1, x(val(r)) - m.l)).style('fill', opts.color);
+  g.append('text').attr('x', (r) => x(val(r)) + 4).attr('y', rowH / 2 - 2).attr('dy', '0.35em').style('font-size', '12px').style('font-variant-numeric', 'tabular-nums').text((r) => fmt(val(r)));
+  const tip = W.tip(el.parentElement);
+  g.on('pointermove', (ev, r) => tip.show(ev, opts.tip(r))).on('pointerleave', () => tip.hide());
+}
+dash.draw('fc-bars', (el) => {
+  const rows = W.ok('gdp_forecasts');
+  if (!rows) { el.textContent = W.failed('gdp_forecasts') ? 'Could not load.' : '—'; if (W.failed('gdp_forecasts')) W.done(el); return; }
+  W.done(el);
+  const r2 = rows.filter((r) => r.gdp_2027_pct !== null && r.gdp_2027_pct !== '');
+  hbars(el, r2, (r) => r.institution, (r) => +r.gdp_2027_pct, { color: () => dash.colors[0], fmt: (v) => v.toFixed(1) + '%', aria: 'Bar chart of 2027 Cambodia GDP growth forecasts by institution',
+    tip: (r) => [r.institution, `2026: ${r.gdp_2026_pct}%`, `2027: ${r.gdp_2027_pct}%`, `Published ${r.published}`] });
+});
+dash.draw('perf-bars', (el) => {
+  const rows = W.ok('performance');
+  if (!rows) { el.textContent = W.failed('performance') ? 'Could not load.' : '—'; if (W.failed('performance')) W.done(el); return; }
+  W.done(el);
+  const { svg, w, h, m } = frame(el, 260, 48);
+  svg.attr('role', 'img').attr('aria-label', 'Grouped bars of WBID revenue and cash operating cost, 2021 to 2027');
+  const x = d3.scaleBand(rows.map((r) => r.period), [m.l, w - m.r]).padding(0.25);
+  const xi = d3.scaleBand(['revenue', 'cash_operating_cost'], [0, x.bandwidth()]).padding(0.08);
+  const y = d3.scaleLinear([0, d3.max(rows, (r) => +r.cash_operating_cost)], [h - m.b, m.t]).nice();
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickFormat((d) => (w < 460 ? d.replace(' Base', 'B').replace('20', "'") : d)));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('$.2~s')));
+  const tip = W.tip(el.parentElement);
+  const g = svg.selectAll('g.p').data(rows).join('g').attr('transform', (r) => `translate(${x(r.period)},0)`);
+  g.selectAll('rect').data((r) => [['revenue', +r.revenue, r], ['cash_operating_cost', +r.cash_operating_cost, r]]).join('rect')
+    .attr('x', (d) => xi(d[0])).attr('width', xi.bandwidth()).attr('y', (d) => y(d[1])).attr('height', (d) => y(0) - y(d[1]))
+    .style('fill', (d) => (d[0] === 'revenue' ? dash.colors[0] : 'var(--cds-chart-muted)'));
+  g.on('pointermove', (ev, r) => tip.show(ev, [r.period, `Revenue ${W.money(+r.revenue)}`, `Cash cost ${W.money(+r.cash_operating_cost)}`, `EBITDA ${W.money(+r.ebitda)}`])).on('pointerleave', () => tip.hide());
+});
+const TIERS = ['1 Protect, refocus', '2 Protect, phase', '3 Optimise', '4 Recover', '5 Fixed'];
+const tierColor = (t) => dash.colors[Math.max(0, TIERS.indexOf(t)) % dash.colors.length];
+dash.draw('tier-legend', (el) => {
+  el.replaceChildren(...TIERS.map((t) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = tierColor(t); s.append(i, t.slice(2)); return s; }));
+});
+dash.draw('exp-bars', (el) => {
+  const rows = W.ok('expenses');
+  if (!rows) { el.textContent = W.failed('expenses') ? 'Could not load.' : '—'; if (W.failed('expenses')) W.done(el); return; }
+  W.done(el);
+  const r2 = rows.slice().sort((a, b) => b.budget_2027 - a.budget_2027);
+  hbars(el, r2, (r) => r.line, (r) => +r.budget_2027, { color: (r) => tierColor(r.tier), fmt: (v) => W.money(v), aria: 'Bar chart of 2027 cash cost by expense line, coloured by priority',
+    tip: (r) => [r.line, W.money(+r.budget_2027) + ` (${r.share_pct}%)`, r.tier.slice(2), +r.saving_est ? 'Saving (est.) ' + W.money(+r.saving_est) : ''] });
+});
+dash.draw('fund-bars', (el) => {
+  const rows = W.ok('scenarios');
+  if (!rows) { el.textContent = W.failed('scenarios') ? 'Could not load.' : '—'; if (W.failed('scenarios')) W.done(el); return; }
+  W.done(el);
+  const { svg, w, h, m } = frame(el, 220, 48);
+  svg.attr('role', 'img').attr('aria-label', 'Grouped bars of 2027 shareholder funding before and after actions by scenario');
+  const x = d3.scaleBand(rows.map((r) => r.scenario), [m.l, w - m.r]).padding(0.3);
+  const xi = d3.scaleBand(['shareholder_funding', 'funding_after_actions'], [0, x.bandwidth()]).padding(0.08);
+  const y = d3.scaleLinear([0, d3.max(rows, (r) => +r.shareholder_funding)], [h - m.b, m.t]).nice();
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('$.2~s')));
+  const tip = W.tip(el.parentElement);
+  const g = svg.selectAll('g.s').data(rows).join('g').attr('transform', (r) => `translate(${x(r.scenario)},0)`);
+  g.selectAll('rect').data((r) => [['shareholder_funding', +r.shareholder_funding], ['funding_after_actions', +r.funding_after_actions]]).join('rect')
+    .attr('x', (d) => xi(d[0])).attr('width', xi.bandwidth()).attr('y', (d) => y(d[1])).attr('height', (d) => y(0) - y(d[1]))
+    .style('fill', (d) => (d[0] === 'funding_after_actions' ? dash.colors[0] : 'var(--cds-chart-muted)'));
+  g.selectAll('text').data((r) => [['shareholder_funding', +r.shareholder_funding], ['funding_after_actions', +r.funding_after_actions]]).join('text')
+    .attr('x', (d) => xi(d[0]) + xi.bandwidth() / 2).attr('y', (d) => y(d[1]) - 4).attr('text-anchor', 'middle').style('font-size', '11px').text((d) => d3.format('$.3~s')(d[1]));
+  g.on('pointermove', (ev, r) => tip.show(ev, [r.scenario, `Revenue ${W.money(+r.revenue)}`, `Before actions ${W.money(+r.shareholder_funding)}`, `After actions ${W.money(+r.funding_after_actions)}`])).on('pointerleave', () => tip.hide());
+});
+</script>
+
+<script>
+// tables
+function cell(tr, text, cls) { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; tr.appendChild(td); return td; }
+function emptyRow(tb, n, msg) { const tr = document.createElement('tr'); const td = cell(tr, msg); td.colSpan = n; tb.replaceChildren(tr); }
+['Global', 'Regional', 'Cambodia', 'WBID'].forEach((lvl) => {
+  dash.draw('d-' + lvl, (tb) => {
+    const rows = W.ok('demand');
+    if (!rows) { emptyRow(tb, 4, W.failed('demand') ? 'Could not load.' : 'Loading…'); return; }
+    tb.replaceChildren(...rows.filter((r) => r.level === lvl).map((r) => {
+      const tr = document.createElement('tr');
+      const td = cell(tr, '');
+      if (r.url && /^https?:\/\//.test(r.url)) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.indicator; td.appendChild(a); }
+      else td.textContent = r.indicator;
+      cell(tr, W.fmtVal(r), 'n'); cell(tr, r.period); cell(tr, r.label);
+      return tr;
+    }));
+  });
+});
+dash.draw('comp', (tb) => {
+  const rows = W.ok('competition');
+  if (!rows) { emptyRow(tb, 5, W.failed('competition') ? 'Could not load.' : 'Loading…'); return; }
+  tb.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr');
+    cell(tr, r.competitor); cell(tr, r.location); cell(tr, r.what_they_offer);
+    const t = cell(tr, ''); const p = document.createElement('span'); p.className = 'w-pill ' + (/^High/.test(r.threat_to_wbid) ? 'w-hi' : /^Medium|Low-Medium/.test(r.threat_to_wbid) ? 'w-me' : 'w-lo'); p.textContent = r.threat_to_wbid; t.appendChild(p);
+    cell(tr, r.wbid_response);
+    return tr;
+  }));
+});
+dash.draw('exp-rows', (tb) => {
+  const rows = W.ok('expenses');
+  if (!rows) { emptyRow(tb, 5, W.failed('expenses') ? 'Could not load.' : 'Loading…'); return; }
+  tb.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr');
+    cell(tr, r.line); cell(tr, W.money(+r.budget_2027), 'n'); cell(tr, r.tier.slice(2)); cell(tr, r.action || '–'); cell(tr, +r.saving_est ? W.money(+r.saving_est) : '–', 'n');
+    return tr;
+  }));
+});
+dash.draw('road-rows', (tb) => {
+  const rows = W.ok('roadmap');
+  if (!rows) { emptyRow(tb, 5, W.failed('roadmap') ? 'Could not load.' : 'Loading…'); return; }
+  tb.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.quarter) + ',' + encodeURIComponent(r.workstream);
+    cell(tr, r.quarter); cell(tr, r.workstream); cell(tr, r.milestone); cell(tr, r.kpi);
+    const v = +r.target; cell(tr, isNaN(v) ? r.target : d3.format(',')(v), 'n');
+    return tr;
+  }));
+});
+</script>
