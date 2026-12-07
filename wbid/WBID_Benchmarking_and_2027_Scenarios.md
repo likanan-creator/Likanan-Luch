@@ -13,7 +13,7 @@ Lenses used: marketing strategist (demand and conversion), long-term-strategy an
 1. **Revenue is growing fast but from almost zero.** Ledger revenue went from $12.6k (2022) to $22.1k (2025) and an estimated $45.9k (2026), +108% on 2025. Cambodia's economy grew about 5% a year over the same period. WBID's growth comes from signing leases, not from the macro tide.
 2. **The cluster still does not cover its cash costs.** Revenue covered 5% of cash operating cost in 2022, 20% in 2025 and about 50% in 2026 (Est.). The 2027 Mgmt Base reaches 65%. EBITDA has been negative every year, and so has net result once $255k depreciation and $615k–651k accrued shareholder interest are added.
 3. **Forecast credibility is the biggest risk.** 2026 revenue will land at about 42% of the approved budget ($45.9k against $110.5k). The 2027 Base ($108.5k) is almost the same number again, so it needs the signed leases to start on time.
-4. **WBID's rent is at the market rate, so volume is the gap, not price.** Liquinex pays about $3.12/m²/month, against $2.90–3.05 for ready-built factories in Phnom Penh. WBID breaks even on cash at about **4,300–4,600 m² leased**, which is **99–106% of the 4,363 m² of existing leasable space**. Occupancy is 62% on signed leases going into 2027. So the existing buildings cannot cover their cash cost even when full: Building 9 (6,992 m², from August 2028) is the route to break-even, not a side project.
+4. **WBID's rent is at the market rate, so volume is the gap, not price.** Liquinex pays about $3.12/m²/month, against $2.90–3.05 for ready-built factories in Phnom Penh. WBID breaks even on cash at about **4,300–4,600 m² leased**, which is **99–106% of the 4,363 m² of existing leasable space**. Occupancy is 62% on signed leases going into 2027. So the existing buildings cannot cover their cash cost even when full: Building 9 (6,992 m², from August 2028) is the route to break-even, not a side project. Building 9 breaks even at 46% occupancy after land lease and financing (from 2029) and clears the 12% investor hurdle at 87%, so HPC plus Unique Noble alone cover its breakeven (section 4.1).
 5. **2027 range (Est.):** revenue **$93k / $108k / $127k** (Downside / Base / Upside). Shareholder funding needed is **$136k / $114k / $104k**, against $60k of current transfers ($5,000 a month). Probability-weighted, about **$108k revenue and $119k funding**. The Upside is WBID's own six-action 2027 improvement plan (Business Proposal Rev8); the HPC and Unique Noble expansions do not fit the existing buildings and land in 2028 with Building 9.
 
 ![Revenue vs cash cost](outputs/wbid_revenue_vs_cost.svg)
@@ -93,10 +93,33 @@ The Cambodia 2026–27 forecasts were cut during 2026 because of oil prices from
 | Existing leasable space | **4,363 m²**: 2,696 m² signed (five leases) + Logistics Center 567 m² + Business Center 1,100 m², both vacant | – | Mgmt (Business Proposal Rev8) |
 | Occupancy | **62%** signed going into 2027; 75% in the 2027 plan (3,259 m²); 92% by 2030–2031 (4,033 m²) | – | Mgmt (Rev8 plan path) |
 | Break-even as occupancy of existing space | **99%** at $3.12; 106% at $2.90 | – | Est. |
-| Building 9 breakeven occupancy | 36% | – | Mgmt (Rev8, board case) |
+| Building 9 breakeven occupancy | **46%** after land lease and financing (investor model); 36% in Rev8 board case | – | Mgmt (Investor Model 2026-10; Rev8) |
 | Building 9 build cost | $220/m² (6,992 m², $1.54M) | – | Mgmt (Building 9 technical reference) |
 
 **Strategist's read.** WBID is priced at or slightly above the market, with a service layer (halal ecosystem, plug-and-play, cluster services) that justifies a small premium. Discounting rent would not fix the P&L. The lever is volume, but the existing buildings run out of space before they reach break-even: only 1,667 m² is vacant, and 1,100 m² of it is office space. Filling all of it gets the existing space to Profit (Revenue − Opex) from 2028 in WBID's plan, but not to cash break-even. The production tenants in the pipeline (HPC 1,200–1,500 m², Unique Noble 2,000 m²) need Building 9.
+
+### 4.1 Combined breakeven: existing buildings vs Building 9
+
+The two assets pass very different tests. The existing buildings have no headroom. Building 9 breaks even at under half full and only needs to be about 87% full to clear the investor hurdle.
+
+| Test | Existing buildings (4,363 m²) | Building 9 (6,992 m²) | Source |
+|---|---:|---:|---|
+| Occupancy now / planned | 62% signed into 2027; 75% plan 2027; 92% by 2030–31 | Opens Aug 2028 (50% in 2028); downside case 70%, base higher | Mgmt (Rev8; Investor Model) |
+| Cash breakeven (profit ≥ 0) | **99%** at $3.12/m² (about 4,320 m²); 106% at $2.90 | **46%** after land lease and financing (about 3,210 m²) | Est. (existing); Investor Model, Cases |
+| Return ≥ 7% cost of debt (25-yr IRR) | Not reachable | **59%** (about 4,140 m²) | Investor Model, Cases |
+| Return ≥ 12% investor hurdle (25-yr IRR) | Not reachable | **87%** (about 6,050 m²) | Investor Model, Cases |
+| Breakeven year | None on the plan path | **2029** after land lease and financing | Investor Model, Summary |
+| Payback of $1.54M build cost | – | **2039** base; 2059 downside | Investor Model, Summary |
+| Returns, base case | – | 14% unlevered IRR; 24% equity IRR (50% debt, 10 yrs); 18% yield on cost (2034); 2.55x interest cover | Investor Model |
+| Rent | $3.12/m² (Liquinex) vs market $2.90–3.05 | $2.65/m² 2028–30, $2.92 from 2031, $3.21 from 2034, + $0.47 management fee | Investor Model, Lease Rates |
+
+**What it means together (Est.).**
+
+- At the 2027 plan occupancy of 75% (3,259 m²), the existing buildings are about 1,060 m² short of cash breakeven. At $3.12/m² that is a gap of roughly **$40k a year**. At 92% (2030–31) the gap narrows to about $11k a year.
+- Building 9's **downside case** (70% occupancy, rent at 90% of plan) still earns about **$40k profit after land lease and financing in 2032**, which roughly covers the existing buildings' gap at 75%. The base case earns about $142k. So the site as a whole breaks even once Building 9 is past about 70% occupancy, even if the existing buildings stay where the plan puts them.
+- Building 9 is most sensitive to **occupancy**: at 80% stabilised occupancy payback slips from 2039 to 2045. Rent 20% lower moves it to 2044, and construction cost 20% higher moves it to 2043. Lease-up is the lever to protect, which supports making the build decision conditional on letters of intent and deposits.
+- **Hurdle for the 31 January 2027 decision:** signed letters of intent for about 46% of Building 9 (about 3,200 m²) cover breakeven. HPC (1,200–1,500 m²) plus Unique Noble (2,000 m²) is 3,200–3,500 m², so those two deals alone reach it. Reaching the 12% investor hurdle needs about 87%, or about 2,550 m² more from new tenants.
+- The Rev8 board case shows 36% breakeven for Building 9. The investor model's 46% includes land lease and financing, so 46% is the figure to use with lenders and investors.
 
 **Data gap closed.** Leasable area and occupancy come from `WBID_Cluster_Business_Proposal_2027-2031_Rev8.docx` (24 Nov 2026).
 
@@ -155,6 +178,7 @@ Probability-weighted: revenue about $108k, EBITDA about ($62k), funding about $1
 - `WBID_Budget_Plan_2021-2027_V4.xlsx`: P&L 2021–2027, 2027 monthly Base, V3 scenario summary
 - `WBID_W4_Weekly_Marketing_Report_28Nov2026-v4.docx`: pipeline (HPC 1,200 m², Unique Noble 2,000 m², Liquinex 858 m²)
 - `WBID_Building9_Financial_Model_Technical_Reference_2026-10.docx`: Building 9 cost and returns
+- `WBID_Building9_Business_Plan_Investor_Model_2026-10.xlsx` (project files): Building 9 breakeven occupancy, payback, IRR, cases and stress tests
 - `WBID_Cluster_Business_Proposal_2027-2031_Rev9_Economist_Style.docx`: 2027 improvement plan context
 
 ## Internal sources (owner's iCloud Documents, WBID/2026)
